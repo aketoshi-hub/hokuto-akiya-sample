@@ -1,0 +1,25 @@
+{
+  "_about": "自治体ごとに変わる設定はここだけ。新しい市町村を足すときはこのファイルを複製して書き換える（README参照）",
+  "pref": "山梨県",
+  "city": "北杜市",
+  "cityEn": "HOKUTO",
+  "areaLabel": "町",
+  "areas": ["明野町", "須玉町", "高根町", "長坂町", "大泉町", "小淵沢町", "白州町", "武川町"],
+  "heroEyebrow": "八ヶ岳と南アルプスのあいだで",
+  "heroTitle": "北杜の家を、<br>暮らす目線でさがす。",
+  "sample": true,
+  "source": {
+    "adapter": "hokuto",
+    "origin": "https://www.city.hokuto.yamanashi.jp",
+    "listUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/",
+    "label": "北杜市公式サイト 空き家バンク"
+  },
+  "contact": {
+    "name": "北杜市",
+    "tel": "0551-42-1361",
+    "mail": "tochiseisaku@city.hokuto.yamanashi.jp",
+    "form": "https://www.city.hokuto.yamanashi.jp/life/hokuto/shiyakusyo/form-akiya/",
+    "register": "https://www.city.hokuto.yamanashi.jp/docs/18795.html",
+    "subsidy": "https://www.city.hokuto.yamanashi.jp/docs/18796.html"
+  }
+}
