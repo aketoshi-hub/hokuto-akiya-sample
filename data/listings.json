@@ -1,3 +1,2915 @@
-{"source":"https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/","fetchedAt":"2026-12-03T03:00:00Z","items":[
-{"id":"売246","pageId":"34782","officialUrl":"https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/34782.html","isNew":false,"deal":"売買","price":1880,"priceLabel":"1,880万円","town":"須玉町","place":"須玉町大豆生田","land":{"m2":1278.19,"tsubo":386},"building":{"m2":175.82,"tsubo":53.1},"farmland":"畑（163平米）","built":{"year":null,"label":"不明（築100年以上）"},"intro":["古民家物件（リフォーム済、母屋修繕不要）/農地付き物件","同一敷地内に離れ（要修繕）、蔵あり","北杜市役所本庁やスーパー、コンビニ、須玉ICの近く"],"repair":{"level":"補修不要","payer":"","points":"補修不要"},"notes":[],"hazard":{"yellow":false,"red":false,"flood":false},"cats":["1,000万円以上","売却物件","須玉町"],"photos":[{"kind":"plan","caption":"間取り図","file":"img/x/00.jpg","thumb":"img/x/00s.jpg"},{"kind":"photo","caption":"外観","file":"img/x/01.jpg","thumb":"img/x/01s.jpg"}],"docs":[{"label":"物件詳細(売246) (PDF 319KB)","href":"https://x/y.pdf"}]}
-]}
+{
+ "source": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/",
+ "fetchedAt": "2026-12-03T03:49:04.090Z",
+ "items": [
+  {
+   "id": "売259",
+   "pageId": "36317",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/36317.html",
+   "isNew": true,
+   "deal": "売買",
+   "price": 380,
+   "priceLabel": "380万円",
+   "town": "白州町",
+   "place": "白州町",
+   "land": {
+    "m2": 181,
+    "tsubo": 54.75,
+    "raw": "181平米(54.75坪)／宅地"
+   },
+   "building": {
+    "m2": 70.38,
+    "tsubo": 21.29,
+    "raw": "70.38平米(21.29坪)／延床"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1996,
+    "label": "平成8年（築30年）"
+   },
+   "intro": [
+    "・ メインの通りから本物件まで200mほど狭小な道路（未舗装）を通ります。 ・ 近隣住民と井戸管理組合有り。井戸使用料は年間1万円。上水道は未接続です。"
+   ],
+   "repair": {
+    "level": "補修不要（一部経年劣化の可能性があります。）",
+    "payer": "購入者負担",
+    "points": "補修不要（一部経年劣化の可能性があります。）"
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "500万円未満",
+    "売却物件",
+    "白州町",
+    "移住定住トピックス"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/3/2/2/_/_______________.jpg",
+     "file": "img/売259/00.jpg",
+     "thumb": "img/売259/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/3/2/3/_/1__.jpeg",
+     "file": "img/売259/01.jpg",
+     "thumb": "img/売259/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "ウッドデッキ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/3/2/4/_/2______.jpeg",
+     "file": "img/売259/02.jpg",
+     "thumb": "img/売259/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/3/2/5/_/3____.jpeg",
+     "file": "img/売259/03.jpg",
+     "thumb": "img/売259/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "リビング",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/3/2/6/_/4____.jpeg",
+     "file": "img/売259/04.jpg",
+     "thumb": "img/売259/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/3/2/7/_/5__.jpeg",
+     "file": "img/売259/05.jpg",
+     "thumb": "img/売259/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "階段",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/3/2/8/_/6__.jpeg",
+     "file": "img/売259/06.jpg",
+     "thumb": "img/売259/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2階上り口",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/3/2/9/_/72____.jpeg",
+     "file": "img/売259/07.jpg",
+     "thumb": "img/売259/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2階反対側",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/3/3/0/_/82____.jpeg",
+     "file": "img/売259/08.jpg",
+     "thumb": "img/売259/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/3/3/1/_/9___.jpeg",
+     "file": "img/売259/09.jpg",
+     "thumb": "img/売259/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洗面室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/3/3/2/_/10___.jpeg",
+     "file": "img/売259/10.jpg",
+     "thumb": "img/売259/10s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "風呂",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/3/3/3/_/11__.jpeg",
+     "file": "img/売259/11.jpg",
+     "thumb": "img/売259/11s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "【売259】物件詳細 (PDF 306KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/3/3/4/_/__259_____.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売258",
+   "pageId": "36269",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/36269.html",
+   "isNew": true,
+   "deal": "売買",
+   "price": 1800,
+   "priceLabel": "1800万円",
+   "town": "明野町",
+   "place": "明野町",
+   "land": {
+    "m2": 321.62,
+    "tsubo": 97.29,
+    "raw": "321.62平米(97.29坪)／宅地"
+   },
+   "building": {
+    "m2": 145.91,
+    "tsubo": 44.13,
+    "raw": "145.91平米(44.13坪)／延床"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1976,
+    "label": "昭和51年（築50年）"
+   },
+   "intro": [
+    "«土地» ・市街地に近く便利、バス停も近い。 ・屋上バルコニーより、南アルプス、富士山、八ヶ岳、茅ヶ岳の眺望可能。（店舗部分からも富士山の眺望可） ・河川沿いは散策コースに最適。 ・洪水ハザードマップに該当。 «建物» ・使いやすい間取り。広い地下空間あり。"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "購入者負担",
+    "points": "補修不要"
+   },
+   "notes": [
+    "※令和8年11月15日（日）までに空き家バンク利用登録が完了している方、且つ令和8年12月7日（月）までに内覧ができる方が優先となります。",
+    "※令和8年11月16日（月）以降に空き家バンク利用登録をした方は、優先内覧対応期間以降のご案内となります。",
+    "優先期間中に商談に至った場合、内覧不可となる場合もあります。",
+    "優先内覧募集期間：令和8年11月16日（月）から令和8年11月23日（月）まで",
+    "優先内覧対応期間：令和8年11月16日（月）から令和8年12月7日（月）まで"
+   ],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": true
+   },
+   "cats": [
+    "1,000万円以上",
+    "売却物件",
+    "明野町",
+    "移住定住トピックス"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/1/7/2/_/____.jpg",
+     "file": "img/売258/00.jpg",
+     "thumb": "img/売258/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観（敷地南東から撮影）",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/1/7/3/_/1.jpg",
+     "file": "img/売258/01.jpg",
+     "thumb": "img/売258/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "眺望",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/1/7/4/_/1-1.jpg",
+     "file": "img/売258/02.jpg",
+     "thumb": "img/売258/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "玄関",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/1/7/6/_/6.jpg",
+     "file": "img/売258/03.jpg",
+     "thumb": "img/売258/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "1階和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/1/7/7/_/8.jpg",
+     "file": "img/売258/04.jpg",
+     "thumb": "img/売258/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "1階（居間）",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/1/7/8/_/9.jpg",
+     "file": "img/売258/05.jpg",
+     "thumb": "img/売258/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "1階（店舗部部分）",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/1/7/9/_/10.jpg",
+     "file": "img/売258/06.jpg",
+     "thumb": "img/売258/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2階（和室）",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/1/8/0/_/11.jpg",
+     "file": "img/売258/07.jpg",
+     "thumb": "img/売258/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "台所（キッチン）",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/1/8/1/_/16.jpg",
+     "file": "img/売258/08.jpg",
+     "thumb": "img/売258/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洗面台",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/1/8/2/_/14.jpg",
+     "file": "img/売258/09.jpg",
+     "thumb": "img/売258/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "浴室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/1/8/3/_/12.jpg",
+     "file": "img/売258/10.jpg",
+     "thumb": "img/売258/10s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/1/8/4/_/15.jpg",
+     "file": "img/売258/11.jpg",
+     "thumb": "img/売258/11s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "庭・接道",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/2/2/6/_/photo_20261112-193817.jpg",
+     "file": "img/売258/12.jpg",
+     "thumb": "img/売258/12s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売258) (PDF 324KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/3/9/4/_/______258_.pdf"
+    },
+    {
+     "label": "周辺環境図 (JPG 182KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/2/2/8/_/_____.jpg"
+    },
+    {
+     "label": "洪水マップ (PDF 110KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/5/0/9/2/2/7/_/_____.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売188",
+   "pageId": "30668",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/30668.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 3600,
+   "priceLabel": "3,600万円",
+   "town": "大泉町",
+   "place": "大泉町西井出",
+   "land": {
+    "m2": 1103,
+    "tsubo": 333,
+    "raw": "1103平米(約333坪)"
+   },
+   "building": {
+    "m2": 205.7,
+    "tsubo": 62.2,
+    "raw": "2階地下1階205.7平米(約62.2坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 2009,
+    "label": "平成21年"
+   },
+   "intro": [
+    "元動物病院兼住居の物件。 富士山、八ヶ岳、南アルプスを望むことができます。 屋根には太陽光パネルが設置済みです。"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "",
+    "points": "補修不要"
+   },
+   "notes": [
+    "※この物件は北杜市空き家バンク活用促進リフォーム費等補助金の対象外です"
+   ],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "1,000万円以上",
+    "売却物件",
+    "大泉町",
+    "移住定住トピックス"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/4/7/1/6/_/___.jpg",
+     "file": "img/売188/00.jpg",
+     "thumb": "img/売188/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/4/7/1/5/_/____.jpg",
+     "file": "img/売188/01.jpg",
+     "thumb": "img/売188/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観北側",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/4/7/1/7/_/____.jpg",
+     "file": "img/売188/02.jpg",
+     "thumb": "img/売188/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/4/7/1/8/_/____.jpg",
+     "file": "img/売188/03.jpg",
+     "thumb": "img/売188/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洗面所",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/4/7/1/9/_/___.jpg",
+     "file": "img/売188/04.jpg",
+     "thumb": "img/売188/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "浴室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/4/7/2/0/_/__.jpg",
+     "file": "img/売188/05.jpg",
+     "thumb": "img/売188/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/4/7/2/1/_/___.jpg",
+     "file": "img/売188/06.jpg",
+     "thumb": "img/売188/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "LDK",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/4/7/2/2/_/LDK.jpg",
+     "file": "img/売188/07.jpg",
+     "thumb": "img/売188/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2階洋室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/4/7/2/3/_/2___.jpg",
+     "file": "img/売188/08.jpg",
+     "thumb": "img/売188/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "元病院室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/4/7/2/4/_/____3.jpg",
+     "file": "img/売188/09.jpg",
+     "thumb": "img/売188/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "サンルーム",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/4/7/2/5/_/_____2.jpg",
+     "file": "img/売188/10.jpg",
+     "thumb": "img/売188/10s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "薪ストーブ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/4/7/2/6/_/_____.jpg",
+     "file": "img/売188/11.jpg",
+     "thumb": "img/売188/11s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "眺望",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/4/7/2/7/_/__.jpg",
+     "file": "img/売188/12.jpg",
+     "thumb": "img/売188/12s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売188) (PDF 294KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/3/1/5/_/______188_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "貸154",
+   "pageId": "35697",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/35697.html",
+   "isNew": false,
+   "deal": "賃貸",
+   "price": 15,
+   "priceLabel": "月額15万円",
+   "town": "小淵沢町",
+   "place": "小淵沢町",
+   "land": {
+    "m2": 500,
+    "tsubo": 150,
+    "raw": "約500平米(約150坪)"
+   },
+   "building": {
+    "m2": 213.19,
+    "tsubo": 64.5,
+    "raw": "213.19平米(64.5坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1975,
+    "label": "昭和50年"
+   },
+   "intro": [
+    "集落内にあるカーポート付きの物件",
+    "生活拠点として使いやすい、落ち着いた住まいです。",
+    "敷地内北側に別棟があり、貸出中です。敷地入口は別棟にお住まいの方と共有となります。"
+   ],
+   "repair": {
+    "level": "補修不要",
+    "payer": "",
+    "points": ""
+   },
+   "notes": [
+    "※この物件は北杜市空き家バンク登録物件リフォーム費等補助金の交付対象外です"
+   ],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "10万円以上",
+    "エリア",
+    "ジャンル",
+    "小淵沢町",
+    "移住定住トピックス",
+    "賃貸物件",
+    "賃貸物件（月額）"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/8/7/5/_/_____154_.jpg",
+     "file": "img/貸154/00.jpg",
+     "thumb": "img/貸154/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/8/6/3/_/01___.jpg",
+     "file": "img/貸154/01.jpg",
+     "thumb": "img/貸154/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "リビングダイニング",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/8/6/4/_/02___.jpg",
+     "file": "img/貸154/02.jpg",
+     "thumb": "img/貸154/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/8/6/5/_/03_____.jpg",
+     "file": "img/貸154/03.jpg",
+     "thumb": "img/貸154/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "リビング",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/8/6/6/_/04_____.jpg",
+     "file": "img/貸154/04.jpg",
+     "thumb": "img/貸154/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "サンルーム",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/8/6/7/_/05______.jpg",
+     "file": "img/貸154/05.jpg",
+     "thumb": "img/貸154/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "1階8畳間",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/8/6/8/_/06______.jpg",
+     "file": "img/貸154/06.jpg",
+     "thumb": "img/貸154/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洗面・脱衣所",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/8/6/9/_/07______.jpg",
+     "file": "img/貸154/07.jpg",
+     "thumb": "img/貸154/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "風呂",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/8/7/0/_/08___.jpg",
+     "file": "img/貸154/08.jpg",
+     "thumb": "img/貸154/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "納戸",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/8/7/1/_/09___.jpg",
+     "file": "img/貸154/09.jpg",
+     "thumb": "img/貸154/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2階12.5畳間",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/8/7/2/_/10_2_12.5_.jpg",
+     "file": "img/貸154/10.jpg",
+     "thumb": "img/貸154/10s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2階7畳間",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/8/7/3/_/11_2_7__.jpg",
+     "file": "img/貸154/11.jpg",
+     "thumb": "img/貸154/11s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "カーポート",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/8/7/4/_/12______.jpg",
+     "file": "img/貸154/12.jpg",
+     "thumb": "img/貸154/12s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(貸154) (PDF 324KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/8/7/6/_/______154_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売256",
+   "pageId": "35799",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/35799.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 980,
+   "priceLabel": "980万円",
+   "town": "白州町",
+   "place": "白州町大坊",
+   "land": {
+    "m2": 185,
+    "tsubo": 55.96,
+    "raw": "185平米(55.96坪)"
+   },
+   "building": {
+    "m2": 57.57,
+    "tsubo": 17.41,
+    "raw": "57.57平米(17.41坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1994,
+    "label": "平成6年"
+   },
+   "intro": [
+    "集落から離れた別荘エリアにある、コンパクトなログハウス。",
+    "物置小屋付きです。"
+   ],
+   "repair": {
+    "level": "一部経年劣化の可能性あり",
+    "payer": "購入者負担",
+    "points": ""
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "500万円～1,000万円未満",
+    "エリア",
+    "ジャンル",
+    "売却物件",
+    "白州町",
+    "移住定住トピックス"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/6/3/0/8/_/__________.png",
+     "file": "img/売256/00.jpg",
+     "thumb": "img/売256/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/6/3/0/9/_/__.jpeg",
+     "file": "img/売256/01.jpg",
+     "thumb": "img/売256/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観2",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/6/3/1/0/_/_____.jpeg",
+     "file": "img/売256/02.jpg",
+     "thumb": "img/売256/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "居間",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/6/3/0/2/_/1.jpeg",
+     "file": "img/売256/03.jpg",
+     "thumb": "img/売256/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "台所",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/6/3/0/3/_/2.jpeg",
+     "file": "img/売256/04.jpg",
+     "thumb": "img/売256/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "薪ストーブ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/6/3/0/4/_/3.jpeg",
+     "file": "img/売256/05.jpg",
+     "thumb": "img/売256/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2階",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/6/3/0/5/_/4.jpeg",
+     "file": "img/売256/06.jpg",
+     "thumb": "img/売256/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2階",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/6/3/0/6/_/5.jpeg",
+     "file": "img/売256/07.jpg",
+     "thumb": "img/売256/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/6/3/0/7/_/6.jpeg",
+     "file": "img/売256/08.jpg",
+     "thumb": "img/売256/08s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売256) (PDF 317KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/5/0/6/3/1/1/_/______256_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売220",
+   "pageId": "33280",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33280.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 380,
+   "priceLabel": "380万円",
+   "town": "須玉町",
+   "place": "須玉町比志",
+   "land": {
+    "m2": 582.93,
+    "tsubo": 176,
+    "raw": "582.93平米(約176坪)"
+   },
+   "building": {
+    "m2": 195.84,
+    "tsubo": 59.2,
+    "raw": "1階195.84平米(約59.2坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": null,
+    "label": "不祥"
+   },
+   "intro": [
+    "集落の中の静かな環境 かや葺屋根にトタンをかぶせた古民家 経年劣化により大規模な補修が必要"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "",
+    "points": "外壁、内壁、床、畳、トイレ、台所、浴室、給湯器、洗面所など大規模な修繕が必要"
+   },
+   "notes": [
+    "※この物件は北杜市空き家バンク活用促進リフォーム費等補助金の一部が利用可能です"
+   ],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "500万円未満",
+    "売却物件",
+    "移住定住トピックス",
+    "要リフォーム物件",
+    "須玉町"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/0/_/__________.jpg",
+     "file": "img/売220/00.jpg",
+     "thumb": "img/売220/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/2/9/_/__.jpg",
+     "file": "img/売220/01.jpg",
+     "thumb": "img/売220/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/1/_/__2.jpg",
+     "file": "img/売220/02.jpg",
+     "thumb": "img/売220/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "玄関",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/2/_/__.jpg",
+     "file": "img/売220/03.jpg",
+     "thumb": "img/売220/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "ダイニングキッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/3/_/_________.jpg",
+     "file": "img/売220/04.jpg",
+     "thumb": "img/売220/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/4/_/____2.jpg",
+     "file": "img/売220/05.jpg",
+     "thumb": "img/売220/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洗面所",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/5/_/___.jpg",
+     "file": "img/売220/06.jpg",
+     "thumb": "img/売220/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/6/_/__1.jpg",
+     "file": "img/売220/07.jpg",
+     "thumb": "img/売220/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/7/_/__3.jpg",
+     "file": "img/売220/08.jpg",
+     "thumb": "img/売220/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/8/_/__4.jpg",
+     "file": "img/売220/09.jpg",
+     "thumb": "img/売220/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/9/_/__5.jpg",
+     "file": "img/売220/10.jpg",
+     "thumb": "img/売220/10s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "縁側",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/4/0/_/__.jpg",
+     "file": "img/売220/11.jpg",
+     "thumb": "img/売220/11s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "かまど",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/4/1/_/___.jpg",
+     "file": "img/売220/12.jpg",
+     "thumb": "img/売220/12s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売220) (PDF 338KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/4/2/_/______220_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売250",
+   "pageId": "35517",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/35517.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 1000,
+   "priceLabel": "1,000万円",
+   "town": "明野町",
+   "place": "明野町上手",
+   "land": {
+    "m2": 501.35,
+    "tsubo": 151,
+    "raw": "501.35平米(約151坪)"
+   },
+   "building": {
+    "m2": 90.65,
+    "tsubo": 27,
+    "raw": "90.65平米(約27坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1979,
+    "label": "昭和54年"
+   },
+   "intro": [
+    "昔ながらの集落内にある庭付きの平屋物件",
+    "庭からは富士山が望めます"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "入居者負担",
+    "points": "給湯器等"
+   },
+   "notes": [
+    "※この物件は北杜市空き家バンク登録物件リフォーム費等補助金交付の対象外です"
+   ],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "1,000万円以上",
+    "売却物件",
+    "明野町",
+    "移住定住トピックス"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/4/8/8/8/_/____.jpeg",
+     "file": "img/売250/00.jpg",
+     "thumb": "img/売250/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/4/8/7/9/_/1__.jpeg",
+     "file": "img/売250/01.jpg",
+     "thumb": "img/売250/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "玄関",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/4/8/8/0/_/2__.jpeg",
+     "file": "img/売250/02.jpg",
+     "thumb": "img/売250/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "東側和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/4/8/8/1/_/3__8__.jpeg",
+     "file": "img/売250/03.jpg",
+     "thumb": "img/売250/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "廊下",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/4/8/8/2/_/4__.jpeg",
+     "file": "img/売250/04.jpg",
+     "thumb": "img/売250/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "西側和室8畳",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/4/8/8/3/_/5__8__.jpeg",
+     "file": "img/売250/05.jpg",
+     "thumb": "img/売250/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洗面室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/4/8/8/4/_/6___.jpeg",
+     "file": "img/売250/06.jpg",
+     "thumb": "img/売250/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/4/8/8/5/_/7____.jpeg",
+     "file": "img/売250/07.jpg",
+     "thumb": "img/売250/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "流し台",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/4/8/8/6/_/8___.jpeg",
+     "file": "img/売250/08.jpg",
+     "thumb": "img/売250/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/4/8/8/7/_/9___.jpeg",
+     "file": "img/売250/09.jpg",
+     "thumb": "img/売250/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "浴室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/4/8/7/7/_/10__.jpeg",
+     "file": "img/売250/10.jpg",
+     "thumb": "img/売250/10s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "庭からの眺望",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/4/8/7/8/_/11__.jpeg",
+     "file": "img/売250/11.jpg",
+     "thumb": "img/売250/11s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売250) (PDF 292KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/5/0/4/8/8/9/_/______250_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売254",
+   "pageId": "35521",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/35521.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 800,
+   "priceLabel": "800万円",
+   "town": "須玉町",
+   "place": "須玉町若神子",
+   "land": {
+    "m2": 126,
+    "tsubo": 38,
+    "raw": "126平米(38坪)"
+   },
+   "building": {
+    "m2": 59.61,
+    "tsubo": 18,
+    "raw": "59.61平米(18坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 2002,
+    "label": "平成14年"
+   },
+   "intro": [
+    "自然が身近に感じられる高床式住宅",
+    "玄関アプローチ部分のウッドデッキが朽ちているため再建が必要です"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "入居者負担",
+    "points": "・玄関アプローチ部分のデッキ"
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "500万円～1,000万円未満",
+    "売却物件",
+    "移住定住トピックス",
+    "須玉町"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/0/3/8/_/______254_.jpg",
+     "file": "img/売254/00.jpg",
+     "thumb": "img/売254/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/0/2/9/_/1__.jpg",
+     "file": "img/売254/01.jpg",
+     "thumb": "img/売254/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "リビングダイニング",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/0/3/0/_/2_________.jpg",
+     "file": "img/売254/02.jpg",
+     "thumb": "img/売254/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "リビングダイニング",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/0/3/1/_/3_________2.jpg",
+     "file": "img/売254/03.jpg",
+     "thumb": "img/売254/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/0/3/2/_/4__.jpg",
+     "file": "img/売254/04.jpg",
+     "thumb": "img/売254/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "階段",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/0/3/3/_/52F__.jpg",
+     "file": "img/売254/05.jpg",
+     "thumb": "img/売254/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/0/4/5/_/8____.jpg",
+     "file": "img/売254/06.jpg",
+     "thumb": "img/売254/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "風呂",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/0/4/6/_/9__.jpg",
+     "file": "img/売254/07.jpg",
+     "thumb": "img/売254/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/0/4/8/_/10___.jpg",
+     "file": "img/売254/08.jpg",
+     "thumb": "img/売254/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "眺望",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/0/4/7/_/__.jpg",
+     "file": "img/売254/09.jpg",
+     "thumb": "img/売254/09s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売254) (PDF 300KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/5/0/5/0/4/2/_/______254_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売251",
+   "pageId": "35266",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/35266.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 400,
+   "priceLabel": "400万円",
+   "town": "明野町",
+   "place": "明野町小笠原",
+   "land": {
+    "m2": 790.18,
+    "tsubo": 239,
+    "raw": "790.18平米(239坪)"
+   },
+   "building": {
+    "m2": 130.34,
+    "tsubo": 39,
+    "raw": "130.34平米(39坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1972,
+    "label": "昭和47年"
+   },
+   "intro": [
+    "昔ながらの集落内に佇む一軒家",
+    "木造2階建ての物件"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "入居者負担",
+    "points": "内装、水回り設備等"
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "500万円未満",
+    "売却物件",
+    "明野町"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/8/0/3/_/______251_.jpg",
+     "file": "img/売251/00.jpg",
+     "thumb": "img/売251/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観1",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/8/0/4/_/1____.jpg",
+     "file": "img/売251/01.jpg",
+     "thumb": "img/売251/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "敷地接道",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/7/9/2/_/2______.jpg",
+     "file": "img/売251/02.jpg",
+     "thumb": "img/売251/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "物件北側小屋",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/7/9/3/_/3_______.jpg",
+     "file": "img/売251/03.jpg",
+     "thumb": "img/売251/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "庭",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/7/9/4/_/4_.jpg",
+     "file": "img/売251/04.jpg",
+     "thumb": "img/売251/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "母屋玄関",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/7/9/5/_/5_____.jpg",
+     "file": "img/売251/05.jpg",
+     "thumb": "img/売251/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "1F和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/7/9/6/_/61F__.jpg",
+     "file": "img/売251/06.jpg",
+     "thumb": "img/売251/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2F和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/7/9/7/_/72F__.jpg",
+     "file": "img/売251/07.jpg",
+     "thumb": "img/売251/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/8/0/2/_/8____.jpg",
+     "file": "img/売251/08.jpg",
+     "thumb": "img/売251/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洗面脱衣所",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/7/9/9/_/9_____.jpg",
+     "file": "img/売251/09.jpg",
+     "thumb": "img/売251/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "浴室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/8/0/5/_/10__.jpg",
+     "file": "img/売251/10.jpg",
+     "thumb": "img/売251/10s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/7/9/0/_/11___.jpg",
+     "file": "img/売251/11.jpg",
+     "thumb": "img/売251/11s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売251) (PDF 315KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/8/0/1/_/______251_.pdf"
+    },
+    {
+     "label": "ハザードマップ (PDF 57.9KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/8/0/0/_/_______.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売248",
+   "pageId": "35081",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/35081.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 3500,
+   "priceLabel": "3,500万円",
+   "town": "大泉町",
+   "place": "大泉町西井出",
+   "land": {
+    "m2": 1174.51,
+    "tsubo": 355,
+    "raw": "1174.51平米(355坪)"
+   },
+   "building": {
+    "m2": 325.2,
+    "tsubo": 98,
+    "raw": "325.2平米(約98坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1986,
+    "label": "昭和61年（築40年以上）"
+   },
+   "intro": [
+    "2階建ての元ペンション兼住居（令和7年まで営業）",
+    "甲斐大泉駅より1.1キロメートル、徒歩約14分",
+    "標高約1180メートル。夏涼しく静かな環境。"
+   ],
+   "repair": {
+    "level": "経年に伴う不具合あり",
+    "payer": "入居者負担",
+    "points": "給湯器等"
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "1,000万円以上",
+    "売却物件",
+    "大泉町"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/5/3/8/_/_____248_.jpeg",
+     "file": "img/売248/00.jpg",
+     "thumb": "img/売248/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/1/7/2/_/__.jpeg",
+     "file": "img/売248/01.jpg",
+     "thumb": "img/売248/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "1F食堂",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/1/6/2/_/1F__.jpeg",
+     "file": "img/売248/02.jpg",
+     "thumb": "img/売248/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "1F食堂横洋室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/1/6/3/_/1F_____.jpeg",
+     "file": "img/売248/03.jpg",
+     "thumb": "img/売248/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "1F玄関横洋室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/1/6/1/_/1F_____.jpeg",
+     "file": "img/売248/04.jpg",
+     "thumb": "img/売248/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "1Fキッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/1/6/0/_/1F____.jpeg",
+     "file": "img/売248/05.jpg",
+     "thumb": "img/売248/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "1F風呂",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/1/6/4/_/1F__.jpg",
+     "file": "img/売248/06.jpg",
+     "thumb": "img/売248/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2F廊下",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/1/7/0/_/2F__.jpg",
+     "file": "img/売248/07.jpg",
+     "thumb": "img/売248/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2F洋室1",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/1/6/7/_/2F__1.jpg",
+     "file": "img/売248/08.jpg",
+     "thumb": "img/売248/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2F洋室2",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/1/6/8/_/2F__2.jpg",
+     "file": "img/売248/09.jpg",
+     "thumb": "img/売248/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2F洋室2内浴室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/1/6/9/_/2F__2__.jpg",
+     "file": "img/売248/10.jpg",
+     "thumb": "img/売248/10s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2Fトイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/1/6/6/_/2F_____.jpg",
+     "file": "img/売248/11.jpg",
+     "thumb": "img/売248/11s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2F眺望",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/3/1/6/5/_/2F_____.jpg",
+     "file": "img/売248/12.jpg",
+     "thumb": "img/売248/12s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売248)(PDF 516KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/5/0/4/3/9/5/_/______248_R8.8.24__.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売246",
+   "pageId": "34782",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/34782.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 1880,
+   "priceLabel": "1,880万円",
+   "town": "須玉町",
+   "place": "須玉町大豆生田",
+   "land": {
+    "m2": 1278.19,
+    "tsubo": 386,
+    "raw": "1278.19平米(386坪)"
+   },
+   "building": {
+    "m2": 175.82,
+    "tsubo": 53.1,
+    "raw": "175.82平米(53.1坪)"
+   },
+   "farmland": "畑（163平米）",
+   "built": {
+    "year": 1926,
+    "label": "不明（築100年以上）",
+    "approx": true
+   },
+   "intro": [
+    "古民家物件（リフォーム済、母屋修繕不要）/農地付き物件",
+    "同一敷地内に離れ（要修繕）、蔵あり",
+    "北杜市役所本庁やスーパー、コンビニ、須玉ICの近く"
+   ],
+   "repair": {
+    "level": "補修不要",
+    "payer": "",
+    "points": "補修不要"
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "1,000万円以上",
+    "売却・農地付き物件",
+    "売却物件",
+    "須玉町"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/4/7/_/___.jpg",
+     "file": "img/売246/00.jpg",
+     "thumb": "img/売246/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/3/5/_/01_____.jpg",
+     "file": "img/売246/01.jpg",
+     "thumb": "img/売246/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "母屋玄関",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/3/6/_/02_____.jpg",
+     "file": "img/売246/02.jpg",
+     "thumb": "img/売246/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "母屋リビング",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/3/7/_/03_______.jpg",
+     "file": "img/売246/03.jpg",
+     "thumb": "img/売246/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "母屋和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/3/8/_/04_____.jpg",
+     "file": "img/売246/04.jpg",
+     "thumb": "img/売246/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "母屋トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/3/9/_/05______.jpg",
+     "file": "img/売246/05.jpg",
+     "thumb": "img/売246/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "母屋洗面所",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/4/0/_/06______.jpg",
+     "file": "img/売246/06.jpg",
+     "thumb": "img/売246/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "母屋風呂",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/4/1/_/07_____.jpg",
+     "file": "img/売246/07.jpg",
+     "thumb": "img/売246/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "母屋台所",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/4/2/_/08_____.jpg",
+     "file": "img/売246/08.jpg",
+     "thumb": "img/売246/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "母屋2階",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/4/3/_/09___2_.jpg",
+     "file": "img/売246/09.jpg",
+     "thumb": "img/売246/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "母屋2階からの眺望",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/4/4/_/10___2______.jpg",
+     "file": "img/売246/10.jpg",
+     "thumb": "img/売246/10s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "離れ外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/4/5/_/11_____.jpg",
+     "file": "img/売246/11.jpg",
+     "thumb": "img/売246/11s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "離れ台所",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/4/6/_/12_____.jpg",
+     "file": "img/売246/12.jpg",
+     "thumb": "img/売246/12s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売246) (PDF 319KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/5/0/_/______246_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売242",
+   "pageId": "34056",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/34056.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 1250,
+   "priceLabel": "1,250万円",
+   "town": "明野町",
+   "place": "明野町上手",
+   "land": {
+    "m2": 805.22,
+    "tsubo": 243,
+    "raw": "805.22平米(約243坪)"
+   },
+   "building": {
+    "m2": 108.45,
+    "tsubo": 32.86,
+    "raw": "108.45平米(32.86坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1981,
+    "label": "昭和56年(築45年)"
+   },
+   "intro": [
+    "集落の中の静かな環境",
+    "2階建ての日本家屋",
+    "庭から甲斐駒ヶ岳が見えます",
+    "現在、居住中"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "",
+    "points": "要補修：浴室、給湯器"
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "1,000万円以上",
+    "売却物件",
+    "明野町"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/9/8/6/3/_/____.png",
+     "file": "img/売242/00.jpg",
+     "thumb": "img/売242/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/9/8/5/3/_/__.jpeg",
+     "file": "img/売242/01.jpg",
+     "thumb": "img/売242/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "玄関",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/9/8/5/5/_/__.jpeg",
+     "file": "img/売242/02.jpg",
+     "thumb": "img/売242/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洋室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/9/8/5/9/_/__.jpeg",
+     "file": "img/売242/03.jpg",
+     "thumb": "img/売242/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/9/8/6/1/_/__.jpeg",
+     "file": "img/売242/04.jpg",
+     "thumb": "img/売242/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室2",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/9/8/6/2/_/__2.jpeg",
+     "file": "img/売242/05.jpg",
+     "thumb": "img/売242/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2階洋室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/9/8/5/0/_/2___.jpeg",
+     "file": "img/売242/06.jpg",
+     "thumb": "img/売242/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/9/8/5/1/_/____.jpeg",
+     "file": "img/売242/07.jpg",
+     "thumb": "img/売242/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洗面台",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/9/8/5/6/_/___.jpeg",
+     "file": "img/売242/08.jpg",
+     "thumb": "img/売242/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "浴室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/9/8/6/0/_/__.jpeg",
+     "file": "img/売242/09.jpg",
+     "thumb": "img/売242/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/9/8/5/2/_/___.jpeg",
+     "file": "img/売242/10.jpg",
+     "thumb": "img/売242/10s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "眺望2",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/9/8/5/8/_/__2.jpeg",
+     "file": "img/売242/11.jpg",
+     "thumb": "img/売242/11s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "眺望",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/9/8/5/7/_/__.jpeg",
+     "file": "img/売242/12.jpg",
+     "thumb": "img/売242/12s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売242) (XLSX 53.4KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/4/9/9/8/5/4/_/uri_242.xlsx"
+    }
+   ]
+  },
+  {
+   "id": "売235",
+   "pageId": "33442",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33442.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 800,
+   "priceLabel": "800万円",
+   "town": "武川町",
+   "place": "武川町三吹",
+   "land": {
+    "m2": 522.5,
+    "tsubo": 158.3,
+    "raw": "522.5平米(約158.3坪)"
+   },
+   "building": {
+    "m2": 179,
+    "tsubo": 54,
+    "raw": "2階179平米(約54坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1951,
+    "label": "昭和26年"
+   },
+   "intro": [
+    "集落の中の静かな環境 2階部分を増築した日本家屋 土砂災害警戒区域（イエローゾーン） 敷地の一部が土砂災害特別警戒区域（レッドゾーン）"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "",
+    "points": "補修不要"
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": true,
+    "red": true,
+    "flood": false
+   },
+   "cats": [
+    "500万円～1,000万円未満",
+    "売却物件",
+    "武川町",
+    "移住定住トピックス"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/9/9/7/_/____.png",
+     "file": "img/売235/00.jpg",
+     "thumb": "img/売235/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/9/9/8/_/__.jpg",
+     "file": "img/売235/01.jpg",
+     "thumb": "img/売235/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/9/9/9/_/____.jpg",
+     "file": "img/売235/02.jpg",
+     "thumb": "img/売235/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "浴室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/7/0/0/0/_/__.jpg",
+     "file": "img/売235/03.jpg",
+     "thumb": "img/売235/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/7/0/0/1/_/___.jpg",
+     "file": "img/売235/04.jpg",
+     "thumb": "img/売235/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/7/0/0/2/_/__1.jpg",
+     "file": "img/売235/05.jpg",
+     "thumb": "img/売235/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/7/0/0/3/_/__2-1.jpg",
+     "file": "img/売235/06.jpg",
+     "thumb": "img/売235/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/7/0/0/4/_/__3-1.jpg",
+     "file": "img/売235/07.jpg",
+     "thumb": "img/売235/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/7/0/0/5/_/__4.jpg",
+     "file": "img/売235/08.jpg",
+     "thumb": "img/売235/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "倉庫",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/7/0/0/6/_/__.jpg",
+     "file": "img/売235/09.jpg",
+     "thumb": "img/売235/09s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売235) (PDF 272KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/4/9/7/0/0/7/_/______235_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売156",
+   "pageId": "21583",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/21583.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 1000,
+   "priceLabel": "1,000万円",
+   "town": "高根町",
+   "place": "高根町",
+   "land": {
+    "m2": 329,
+    "tsubo": 99.5,
+    "raw": "329平米"
+   },
+   "building": {
+    "m2": 41.78,
+    "tsubo": 12.63,
+    "raw": "1階41.78平米(12.63坪)、2階42.78平米（12.94坪）"
+   },
+   "farmland": null,
+   "built": {
+    "year": 2000,
+    "label": "平成12年"
+   },
+   "intro": [
+    "緑に囲まれた雰囲気の良い物件。周辺は別荘利用や移住者が多い地域です。 全窓ペアガラス。居住部分はペアガラス＋二重サッシで寒冷地仕様となっています。 給湯器の故障、電動シャッター2か所故障あり。現況引き渡しとなりますので、補修する場合は購入者負担となります。 当該物件は道路に接していません、詳しくは下記の資料「周辺環境図」をご参照ください。"
+   ],
+   "repair": {
+    "level": "補修が必要",
+    "payer": "購入者",
+    "points": "給湯器、電動シャッター2か所"
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "1,000万円以上",
+    "売却物件",
+    "移住定住トピックス",
+    "高根町"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/2/9/6/_/____.jpg",
+     "file": "img/売156/00.jpg",
+     "thumb": "img/売156/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/2/9/5/_/__.JPG",
+     "file": "img/売156/01.jpg",
+     "thumb": "img/売156/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "リビング",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/2/9/7/_/____.JPG",
+     "file": "img/売156/02.jpg",
+     "thumb": "img/売156/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/2/9/8/_/____.JPG",
+     "file": "img/売156/03.jpg",
+     "thumb": "img/売156/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "玄関",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/2/9/9/_/__.JPG",
+     "file": "img/売156/04.jpg",
+     "thumb": "img/売156/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洗面所",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/3/0/0/_/1F___.JPG",
+     "file": "img/売156/05.jpg",
+     "thumb": "img/売156/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "浴室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/3/0/2/_/__.JPG",
+     "file": "img/売156/06.jpg",
+     "thumb": "img/売156/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "1Fトイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/3/1/1/_/1F___.JPG",
+     "file": "img/売156/07.jpg",
+     "thumb": "img/売156/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2F洋室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/3/1/2/_/2F__.JPG",
+     "file": "img/売156/08.jpg",
+     "thumb": "img/売156/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2F洋室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/3/1/3/_/2F__2.JPG",
+     "file": "img/売156/09.jpg",
+     "thumb": "img/売156/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2F洋室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/3/1/4/_/2F__3.JPG",
+     "file": "img/売156/10.jpg",
+     "thumb": "img/売156/10s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2Fトイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/3/1/5/_/2F___.JPG",
+     "file": "img/売156/11.jpg",
+     "thumb": "img/売156/11s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "道路",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/3/1/6/_/__.JPG",
+     "file": "img/売156/12.jpg",
+     "thumb": "img/売156/12s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売156) (PDF 425KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/3/0/8/_/______156_.pdf"
+    },
+    {
+     "label": "周辺環境図(売156) (JPG 285KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/4/0/3/3/1/0/_/_______156_.jpg"
+    }
+   ]
+  },
+  {
+   "id": "売208",
+   "pageId": "30409",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/30409.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 1500,
+   "priceLabel": "1500万円",
+   "town": "須玉町",
+   "place": "須玉町東向",
+   "land": {
+    "m2": 1453.46,
+    "tsubo": 439,
+    "raw": "1453.46平米(約439坪)"
+   },
+   "building": {
+    "m2": 129.55,
+    "tsubo": 39.1,
+    "raw": "1階129.55平米(約39.1坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": null,
+    "label": "不詳"
+   },
+   "intro": [
+    "集落の中の静かな環境 平屋の古民家 古民家をリフォームしてある物件です 敷地の一部が土砂災害警戒区域（イエローゾーン）です"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "",
+    "points": "内装、天井、床、畳、浴室"
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": true,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "1,000万円以上",
+    "売却・農地付き物件",
+    "売却物件",
+    "移住定住トピックス",
+    "須玉町"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/1/7/_/___.jpg",
+     "file": "img/売208/00.jpg",
+     "thumb": "img/売208/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/1/6/_/__.jpg",
+     "file": "img/売208/01.jpg",
+     "thumb": "img/売208/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "玄関・土間",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/1/8/_/_____.jpg",
+     "file": "img/売208/02.jpg",
+     "thumb": "img/売208/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/1/9/_/____.jpg",
+     "file": "img/売208/03.jpg",
+     "thumb": "img/売208/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洗面所",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/0/_/___.jpg",
+     "file": "img/売208/04.jpg",
+     "thumb": "img/売208/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "浴室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/1/_/__.jpg",
+     "file": "img/売208/05.jpg",
+     "thumb": "img/売208/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/2/_/___.jpg",
+     "file": "img/売208/06.jpg",
+     "thumb": "img/売208/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "ダイニング",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/3/_/_____.jpg",
+     "file": "img/売208/07.jpg",
+     "thumb": "img/売208/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/4/_/__2.jpg",
+     "file": "img/売208/08.jpg",
+     "thumb": "img/売208/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/5/_/__4.jpg",
+     "file": "img/売208/09.jpg",
+     "thumb": "img/売208/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洋室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/6/_/__1.jpg",
+     "file": "img/売208/10.jpg",
+     "thumb": "img/売208/10s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "縁側",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/7/_/__.jpg",
+     "file": "img/売208/11.jpg",
+     "thumb": "img/売208/11s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "天井",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/8/_/__.jpg",
+     "file": "img/売208/12.jpg",
+     "thumb": "img/売208/12s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売208) (PDF 378KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/9/_/______208_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売180",
+   "pageId": "27494",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/27494.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 760,
+   "priceLabel": "760万円",
+   "town": "白州町",
+   "place": "白州町横手",
+   "land": {
+    "m2": 185,
+    "tsubo": 55.96,
+    "raw": "185平米(約55.96坪)"
+   },
+   "building": {
+    "m2": 53.82,
+    "tsubo": 16.28,
+    "raw": "1階53.82平米(約16.28坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1992,
+    "label": "平成4年"
+   },
+   "intro": [
+    "平屋のコンパクトな物件"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "",
+    "points": "給湯器"
+   },
+   "notes": [
+    "※この物件は北杜市空き家バンク登録物件リフォーム費等補助金の交付対象外です"
+   ],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "500万円～1,000万円未満",
+    "売却物件",
+    "白州町",
+    "移住定住トピックス"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/1/8/2/9/_/____.jpg",
+     "file": "img/売180/00.jpg",
+     "thumb": "img/売180/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/2/4/1/0/_/__.jpg",
+     "file": "img/売180/01.jpg",
+     "thumb": "img/売180/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "玄関",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/2/4/1/1/_/__.jpg",
+     "file": "img/売180/02.jpg",
+     "thumb": "img/売180/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "リビング",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/2/4/1/2/_/____.jpg",
+     "file": "img/売180/03.jpg",
+     "thumb": "img/売180/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "ダイニング",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/2/4/1/3/_/_____.jpg",
+     "file": "img/売180/04.jpg",
+     "thumb": "img/売180/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/2/4/1/4/_/____.jpg",
+     "file": "img/売180/05.jpg",
+     "thumb": "img/売180/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "脱衣所",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/2/4/1/5/_/___.jpg",
+     "file": "img/売180/06.jpg",
+     "thumb": "img/売180/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "浴室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/2/4/1/6/_/__.jpg",
+     "file": "img/売180/07.jpg",
+     "thumb": "img/売180/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/2/4/1/7/_/___.jpg",
+     "file": "img/売180/08.jpg",
+     "thumb": "img/売180/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洋室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/2/4/1/8/_/__1.jpg",
+     "file": "img/売180/09.jpg",
+     "thumb": "img/売180/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/2/4/1/9/_/__.jpg",
+     "file": "img/売180/10.jpg",
+     "thumb": "img/売180/10s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売180) (PDF 498KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/4/2/2/4/2/0/_/______180_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売186",
+   "pageId": "28020",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/28020.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 500,
+   "priceLabel": "500万円",
+   "town": "明野町",
+   "place": "明野町上手",
+   "land": {
+    "m2": 604.48,
+    "tsubo": 182.85,
+    "raw": "604.48平米(約182.85坪)"
+   },
+   "building": {
+    "m2": 113.21,
+    "tsubo": 34.24,
+    "raw": "2階113.21平米(約34.24坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1920,
+    "label": "大正時代頃",
+    "approx": true
+   },
+   "intro": [
+    "周辺は昔ながらの集落 南アルプスの眺望良好 建物は築年数相当の傷みがあり、水回り設備全般、内装等全体的な補修が必要"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "",
+    "points": "全体的なリフォームが必要"
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": true,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "500万円～1,000万円未満",
+    "売却物件",
+    "明野町",
+    "移住定住トピックス"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/4/6/_/__500_______.jpg",
+     "file": "img/売186/00.jpg",
+     "thumb": "img/売186/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/4/4/_/__.jpg",
+     "file": "img/売186/01.jpg",
+     "thumb": "img/売186/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "玄関",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/4/7/_/__.jpg",
+     "file": "img/売186/02.jpg",
+     "thumb": "img/売186/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/4/8/_/____.jpg",
+     "file": "img/売186/03.jpg",
+     "thumb": "img/売186/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "浴室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/4/9/_/__.jpg",
+     "file": "img/売186/04.jpg",
+     "thumb": "img/売186/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/5/0/_/___.jpg",
+     "file": "img/売186/05.jpg",
+     "thumb": "img/売186/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "1階和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/5/1/_/1___.jpg",
+     "file": "img/売186/06.jpg",
+     "thumb": "img/売186/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2階和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/5/2/_/2___.jpg",
+     "file": "img/売186/07.jpg",
+     "thumb": "img/売186/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "2階和室2",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/5/3/_/2___2.jpg",
+     "file": "img/売186/08.jpg",
+     "thumb": "img/売186/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "倉",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/5/4/_/_.jpg",
+     "file": "img/売186/09.jpg",
+     "thumb": "img/売186/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "庭",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/5/5/_/_.jpg",
+     "file": "img/売186/10.jpg",
+     "thumb": "img/売186/10s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売186) (PDF 475KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/5/6/_/______186_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売219",
+   "pageId": "32074",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/32074.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 2200,
+   "priceLabel": "2200万円",
+   "town": "長坂町",
+   "place": "長坂町塚川",
+   "land": {
+    "m2": 1298.3,
+    "tsubo": 393,
+    "raw": "1298.3平米(約393坪)"
+   },
+   "building": {
+    "m2": 230.97,
+    "tsubo": 69.8,
+    "raw": "2階230.97平米(約69.8坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1926,
+    "label": "築約100年",
+    "approx": true
+   },
+   "intro": [
+    "集落の中の静かな環境 築約100年の古民家"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "入居者負担",
+    "points": "床、浴室"
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "1,000万円以上",
+    "売却・農地付き物件",
+    "売却物件",
+    "移住定住トピックス",
+    "長坂町"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/0/8/_/__1F.jpg",
+     "file": "img/売219/00.jpg",
+     "thumb": "img/売219/00s.jpg"
+    },
+    {
+     "kind": "plan",
+     "caption": "間取り図2階",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/0/9/_/___2F.jpg",
+     "file": "img/売219/01.jpg",
+     "thumb": "img/売219/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/0/7/_/__.jpg",
+     "file": "img/売219/02.jpg",
+     "thumb": "img/売219/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "玄関",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/1/0/_/__.jpg",
+     "file": "img/売219/03.jpg",
+     "thumb": "img/売219/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "ダイニング",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/1/1/_/_____.jpg",
+     "file": "img/売219/04.jpg",
+     "thumb": "img/売219/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/1/2/_/____.jpg",
+     "file": "img/売219/05.jpg",
+     "thumb": "img/売219/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/1/5/_/___1.jpg",
+     "file": "img/売219/06.jpg",
+     "thumb": "img/売219/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/1/6/_/__1.jpg",
+     "file": "img/売219/07.jpg",
+     "thumb": "img/売219/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/1/8/_/__4.jpg",
+     "file": "img/売219/08.jpg",
+     "thumb": "img/売219/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/1/9/_/__3.jpg",
+     "file": "img/売219/09.jpg",
+     "thumb": "img/売219/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洋室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/2/0/_/__.jpg",
+     "file": "img/売219/10.jpg",
+     "thumb": "img/売219/10s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "庭",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/2/1/_/_.jpg",
+     "file": "img/売219/11.jpg",
+     "thumb": "img/売219/11s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売219) (PDF 363KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/2/2/_/______219_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売224",
+   "pageId": "32335",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/32335.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 980,
+   "priceLabel": "980万円",
+   "town": "武川町",
+   "place": "武川町新奥",
+   "land": {
+    "m2": 899.94,
+    "tsubo": 272.7,
+    "raw": "899.94平米(約272.7坪)"
+   },
+   "building": {
+    "m2": 236.25,
+    "tsubo": 71.4,
+    "raw": "2階236.25平米(約71.4坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1977,
+    "label": "昭和52年"
+   },
+   "intro": [
+    "集落の中の静かな環境 ビルトインガレージ付き 部屋数も多く家族向きの物件"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "入居者負担",
+    "points": "要補修箇所多数"
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "500万円～1,000万円未満",
+    "売却物件",
+    "武川町",
+    "移住定住トピックス"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/3/5/1/0/_/____.png",
+     "file": "img/売224/00.jpg",
+     "thumb": "img/売224/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/3/5/0/8/_/__.jpg",
+     "file": "img/売224/01.jpg",
+     "thumb": "img/売224/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/3/5/1/1/_/____.jpg",
+     "file": "img/売224/02.jpg",
+     "thumb": "img/売224/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "浴室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/3/5/1/2/_/__.jpg",
+     "file": "img/売224/03.jpg",
+     "thumb": "img/売224/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/3/5/1/6/_/___.jpg",
+     "file": "img/売224/04.jpg",
+     "thumb": "img/売224/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/3/5/1/7/_/__.jpg",
+     "file": "img/売224/05.jpg",
+     "thumb": "img/売224/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/3/5/1/8/_/__2.jpg",
+     "file": "img/売224/06.jpg",
+     "thumb": "img/売224/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/3/5/1/9/_/__3.jpg",
+     "file": "img/売224/07.jpg",
+     "thumb": "img/売224/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "ガレージ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/7/3/5/2/0/_/____.jpg",
+     "file": "img/売224/08.jpg",
+     "thumb": "img/売224/08s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売224) (PDF 359KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/4/7/3/5/2/1/_/______224_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売230",
+   "pageId": "33108",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33108.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 700,
+   "priceLabel": "700万円",
+   "town": "須玉町",
+   "place": "須玉町江草",
+   "land": {
+    "m2": 667.49,
+    "tsubo": 201.91,
+    "raw": "667.49平米(約201.91坪)"
+   },
+   "building": {
+    "m2": 129.44,
+    "tsubo": 39.1,
+    "raw": "2階129.44平米(約39.1坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1971,
+    "label": "昭和46年"
+   },
+   "intro": [
+    "集落の中の静かな環境 2階建ての日本家屋 土砂災害警戒区域（イエローゾーン）です"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "",
+    "points": "補修不要"
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": true,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "500万円～1,000万円未満",
+    "売却物件",
+    "移住定住トピックス",
+    "須玉町"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/5/1/7/1/_/___.jpg",
+     "file": "img/売230/00.jpg",
+     "thumb": "img/売230/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/5/1/7/0/_/__.jpg",
+     "file": "img/売230/01.jpg",
+     "thumb": "img/売230/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "玄関",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/5/1/7/2/_/__2.jpg",
+     "file": "img/売230/02.jpg",
+     "thumb": "img/売230/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/5/1/7/3/_/____.jpg",
+     "file": "img/売230/03.jpg",
+     "thumb": "img/売230/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洗面所",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/5/1/7/4/_/___.jpg",
+     "file": "img/売230/04.jpg",
+     "thumb": "img/売230/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "浴室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/5/1/7/5/_/__.jpg",
+     "file": "img/売230/05.jpg",
+     "thumb": "img/売230/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/5/1/7/6/_/___.jpg",
+     "file": "img/売230/06.jpg",
+     "thumb": "img/売230/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/5/1/7/7/_/__.jpg",
+     "file": "img/売230/07.jpg",
+     "thumb": "img/売230/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/5/1/7/8/_/__2.jpg",
+     "file": "img/売230/08.jpg",
+     "thumb": "img/売230/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "廊下",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/5/1/7/9/_/__.jpg",
+     "file": "img/売230/09.jpg",
+     "thumb": "img/売230/09s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "眺望",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/5/1/8/0/_/__.jpg",
+     "file": "img/売230/10.jpg",
+     "thumb": "img/売230/10s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売230) (PDF 391KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/4/9/5/1/8/2/_/______230_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "売233",
+   "pageId": "33275",
+   "officialUrl": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33275.html",
+   "isNew": false,
+   "deal": "売買",
+   "price": 1250,
+   "priceLabel": "1250万円",
+   "town": "大泉町",
+   "place": "大泉町西井出",
+   "land": {
+    "m2": 495,
+    "tsubo": 149,
+    "raw": "495平米(約149坪)"
+   },
+   "building": {
+    "m2": 54.52,
+    "tsubo": 16,
+    "raw": "1階+地下54.52平米(約16坪)"
+   },
+   "farmland": null,
+   "built": {
+    "year": 1990,
+    "label": "平成2年"
+   },
+   "intro": [
+    "林の中の静かな環境 平屋のコンパクトな物件（地下部分あり）"
+   ],
+   "repair": {
+    "level": "",
+    "payer": "",
+    "points": "屋根、床、給湯器"
+   },
+   "notes": [],
+   "hazard": {
+    "yellow": false,
+    "red": false,
+    "flood": false
+   },
+   "cats": [
+    "1,000万円以上",
+    "売却物件",
+    "大泉町",
+    "移住定住トピックス"
+   ],
+   "photos": [
+    {
+     "kind": "plan",
+     "caption": "間取り図",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/3/1/7/_/____.png",
+     "file": "img/売233/00.jpg",
+     "thumb": "img/売233/00s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "外観",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/3/1/6/_/__.jpeg",
+     "file": "img/売233/01.jpg",
+     "thumb": "img/売233/01s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "玄関",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/3/1/8/_/__.jpeg",
+     "file": "img/売233/02.jpg",
+     "thumb": "img/売233/02s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "ダイニングキッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/3/1/9/_/_________.jpeg",
+     "file": "img/売233/03.jpg",
+     "thumb": "img/売233/03s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "キッチン",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/3/2/0/_/____.jpeg",
+     "file": "img/売233/04.jpg",
+     "thumb": "img/売233/04s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洗面室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/3/2/1/_/___.jpeg",
+     "file": "img/売233/05.jpg",
+     "thumb": "img/売233/05s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "浴室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/3/2/2/_/__.jpeg",
+     "file": "img/売233/06.jpg",
+     "thumb": "img/売233/06s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "トイレ",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/3/2/3/_/___.jpeg",
+     "file": "img/売233/07.jpg",
+     "thumb": "img/売233/07s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "洋室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/3/2/4/_/__.jpeg",
+     "file": "img/売233/08.jpg",
+     "thumb": "img/売233/08s.jpg"
+    },
+    {
+     "kind": "photo",
+     "caption": "和室",
+     "src": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/3/2/5/_/__.jpeg",
+     "file": "img/売233/09.jpg",
+     "thumb": "img/売233/09s.jpg"
+    }
+   ],
+   "docs": [
+    {
+     "label": "物件詳細(売233) (PDF 364KB)",
+     "href": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/3/2/6/_/______233_.pdf"
+    }
+   ]
+  }
+ ]
+}
