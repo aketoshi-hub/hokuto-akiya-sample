@@ -1,0 +1,17 @@
+{
+  "name": "hokuto-akiya-sample",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "node scripts/scrape.mjs",
+    "build": "node scripts/build.mjs",
+    "shots": "node scripts/shots.mjs"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0",
+    "sharp": "0.33.5"
+  },
+  "devDependencies": {
+    "playwright": "1.48.2"
+  }
+}

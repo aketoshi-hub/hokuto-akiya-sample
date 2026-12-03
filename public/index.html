@@ -1,0 +1,44 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>北杜市 空き家バンク（提案用サンプル）</title><meta name="description" content="北杜市の空き家バンク掲載物件を、町・価格・古民家・ハザードで探せるサンプルサイト">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"><link rel="stylesheet" href="assets/style.css"></head><body>
+<div class="samplebar"><div class="wrap">提案用サンプル（非公式）です。物件情報は北杜市公式サイトの掲載内容をもとに表示しています。内覧・お問い合わせは北杜市へ。</div></div><header class="site"><div class="wrap"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 24" width="40" height="24"><path d="M0 24 L13 6 L19 13 L27 2 L40 24 Z" fill="currentColor"/></svg></span><span><b>北杜市 空き家バンク</b><em>HOKUTO AKIYA BANK</em></span></a><nav><a href="index.html#list">物件をさがす</a><a href="index.html#towns">町から</a><a href="guide.html">利用の流れ</a></nav></div></header>
+<section class="hero"><div class="wrap hero-in">
+<div><p class="eyebrow">八ヶ岳と南アルプスのあいだで</p><h1>北杜の家を、<br>暮らす目線でさがす。</h1>
+<p class="lead">市の空き家バンクに載っている物件を、町・価格・築年・ハザードで絞り込めます。古民家かどうか、集落の中か、どれくらい手を入れる家か。設計者の目で読んだメモも付けました。</p></div>
+<dl class="stats"><div><dt>掲載中</dt><dd>1<small>件</small></dd></div><div><dt>古民家</dt><dd>1<small>件</small></dd></div><div><dt>更新</dt><dd class="d">12月3日</dd></div></dl>
+</div></section>
+
+<section class="towns" id="towns"><div class="wrap"><h2 class="sec">町からさがす</h2><div class="town-grid">
+<button class="town" data-town="明野町" disabled><b>明野</b><span>0件</span></button><button class="town" data-town="須玉町" ><b>須玉</b><span>1件</span></button><button class="town" data-town="高根町" disabled><b>高根</b><span>0件</span></button><button class="town" data-town="長坂町" disabled><b>長坂</b><span>0件</span></button><button class="town" data-town="大泉町" disabled><b>大泉</b><span>0件</span></button><button class="town" data-town="小淵沢町" disabled><b>小淵沢</b><span>0件</span></button><button class="town" data-town="白州町" disabled><b>白州</b><span>0件</span></button><button class="town" data-town="武川町" disabled><b>武川</b><span>0件</span></button>
+</div></div></section>
+
+<section class="list" id="list"><div class="wrap">
+<div class="filters" role="search">
+<div class="row">
+<div class="seg" role="radiogroup" aria-label="種別"><button class="on" data-deal="">すべて</button><button data-deal="売買">買う</button><button data-deal="賃貸">借りる</button></div>
+<label class="sel"><span>町</span><select id="f-town"><option value="">すべての町</option><option value="明野町">明野町（0）</option><option value="須玉町">須玉町（1）</option><option value="高根町">高根町（0）</option><option value="長坂町">長坂町（0）</option><option value="大泉町">大泉町（0）</option><option value="小淵沢町">小淵沢町（0）</option><option value="白州町">白州町（0）</option><option value="武川町">武川町（0）</option></select></label>
+<label class="sel"><span>価格</span><select id="f-price"><option value="">指定なし</option><option value="0-500">500万円未満</option><option value="500-1000">500〜1,000万円</option><option value="1000-2000">1,000〜2,000万円</option><option value="2000-99999">2,000万円以上</option></select></label>
+<label class="sel"><span>並び順</span><select id="f-sort"><option value="new">新着順</option><option value="price">価格の安い順</option><option value="land">敷地の広い順</option><option value="old">築年の古い順</option></select></label>
+<label class="q"><input id="f-q" type="search" placeholder="地名・キーワード（例：薪ストーブ、眺望）"></label>
+</div>
+<div class="row chips">
+<label><input type="checkbox" id="f-kominka">古民家</label>
+<label><input type="checkbox" id="f-small">手直しが少ない</label>
+<label><input type="checkbox" id="f-farm">農地付き</label>
+<label><input type="checkbox" id="f-view">眺望あり</label>
+<label><input type="checkbox" id="f-safe">ハザード記載なし</label>
+<label><input type="checkbox" id="f-wide">敷地300坪以上</label>
+<label><input type="checkbox" id="f-fav">保存した物件</label>
+</div></div>
+<p class="result"><b id="count">1</b>件 <button id="reset" class="link">条件をクリア</button></p>
+<div class="grid" id="grid"><a class="card" href="b/34782.html" data-id="売246">
+<div class="ph"><img src="img/x/01s.jpg" alt="須玉町大豆生田の古民家の外観" loading="lazy"><span class="no">売246</span></div>
+<div class="cb"><div class="price">1,880<small>万円</small></div><h3>須玉町大豆生田の古民家</h3>
+<dl class="mini"><div><dt>土地</dt><dd>386坪</dd></div><div><dt>建物</dt><dd>53坪</dd></div><div><dt>築</dt><dd>不明</dd></div></dl>
+<div class="tags"><span class="tag kominka">古民家</span><span class="tag">農地付き</span></div></div></a></div>
+<p class="empty" id="empty" hidden>条件に合う物件がありません。条件を少しゆるめてみてください。</p>
+</div></section>
+<footer class="site"><div class="wrap"><div><b>北杜市 空き家バンク（提案用サンプル）</b><p>物件情報の出典：<a href="https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/" target="_blank" rel="noopener">北杜市公式サイト 空き家バンク</a>。最終取得 2026/12/3 12:00:00。</p><p>「設計者の目」は掲載文と写真から読み取った参考情報で、現地は確認していません。</p></div><div><p>制作：未来エージェンシー株式会社</p><p><a href="guide.html">利用の流れ</a></p></div></div></footer>
+<script>window.AKIYA=[{"id":"売246","deal":"売買","town":"須玉町","price":1880,"land":386,"year":null,"kominka":true,"small":true,"farm":true,"view":false,"safe":true,"q":"売246 須玉町大豆生田の古民家 須玉町大豆生田 古民家物件（リフォーム済、母屋修繕不要）/農地付き物件 同一敷地内に離れ（要修繕）、蔵あり 北杜市役所本庁やスーパー、コンビニ、須玉ICの近く 築100年以上の古民家で、母屋はリフォーム済み。離れ（要修繕）と蔵、163㎡の畑付き。市役所本庁・スーパー・須玉ICが近く、古民家なのに暮らしの便が良い珍しい組み合わせ。 間取り図 外観"}]</script><script src="assets/app.js"></script></body></html>
