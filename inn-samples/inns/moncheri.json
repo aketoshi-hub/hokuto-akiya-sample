@@ -1,0 +1,164 @@
+{
+ "slug": "moncheri",
+ "theme": "meadow",
+ "accent": "#8a5a9e",
+ "name": {
+  "ja": "ペンション モン・シェリー",
+  "en": "Pension Mon Chéri",
+  "zh": "Mon Chéri 民宿",
+  "ko": "펜션 몽셰리"
+ },
+ "area": {
+  "ja": "清里高原",
+  "en": "Kiyosato Highlands",
+  "zh": "清里高原",
+  "ko": "기요사토 고원"
+ },
+ "catch": {
+  "ja": "自家農園の野菜で作る、フレンチとイタリアン。",
+  "en": "French & Italian cuisine from our own garden.",
+  "zh": "用自家菜园蔬菜烹制的法餐与意餐。",
+  "ko": "자가 농원 채소로 만드는 프렌치와 이탈리안."
+ },
+ "sub": {
+  "ja": "全4室。ハーブの庭に囲まれた、清里の小さな宿。",
+  "en": "Only 4 rooms, surrounded by a herb garden.",
+  "zh": "仅4间客房，被香草花园环绕的小旅馆。",
+  "ko": "단 4실, 허브 정원에 둘러싸인 작은 숙소."
+ },
+ "rating": {
+  "score": "5.0",
+  "count": "153",
+  "src": "じゃらんnet"
+ },
+ "points": [
+  {
+   "icon": "🍷",
+   "t": {
+    "ja": "自家農園のコース料理",
+    "en": "Garden-to-table course",
+    "zh": "自家菜园套餐",
+    "ko": "자가 농원 코스 요리"
+   },
+   "d": {
+    "ja": "清里産の岩魚や紅鱒、A5和牛のローストビーフも。",
+    "en": "Local char and trout, and A5 wagyu roast beef.",
+    "zh": "清里产岩鱼、虹鳟，还有A5和牛烤牛肉。",
+    "ko": "기요사토산 곤들매기와 송어, A5 와규 로스트비프도."
+   }
+  },
+  {
+   "icon": "🛁",
+   "t": {
+    "ja": "大きな貸切風呂",
+    "en": "Spacious private baths",
+    "zh": "宽敞的包场浴池",
+    "ko": "넓은 전세 욕탕"
+   },
+   "d": {
+    "ja": "大人4〜5人でも入れる広さ。貸切で2か所。",
+    "en": "Two private baths, big enough for 4–5 adults.",
+    "zh": "两处包场浴池，可容纳4〜5位成人。",
+    "ko": "성인 4~5명도 들어가는 전세탕 2곳."
+   }
+  },
+  {
+   "icon": "🌿",
+   "t": {
+    "ja": "草花とハーブの庭",
+    "en": "Flower & herb garden",
+    "zh": "花草与香草庭院",
+    "ko": "꽃과 허브 정원"
+   },
+   "d": {
+    "ja": "季節の草花が迎える、全館禁煙の宿。",
+    "en": "Seasonal blooms greet you. Non-smoking throughout.",
+    "zh": "四季花草相迎，全馆禁烟。",
+    "ko": "계절 꽃이 맞이하는 전관 금연 숙소."
+   }
+  }
+ ],
+ "rooms": [
+  {
+   "t": {
+    "ja": "トリプル",
+    "en": "Triple",
+    "zh": "三人房",
+    "ko": "트리플"
+   },
+   "n": "3",
+   "d": {
+    "ja": "うち2室はトイレ付き",
+    "en": "2 with private toilet",
+    "zh": "其中2间带卫生间",
+    "ko": "그중 2실 화장실 포함"
+   }
+  },
+  {
+   "t": {
+    "ja": "ファミリー（4〜5名）",
+    "en": "Family (4–5)",
+    "zh": "家庭房（4〜5人）",
+    "ko": "패밀리(4~5명)"
+   },
+   "n": "1",
+   "d": {
+    "ja": "グループやご家族に",
+    "en": "For families and groups",
+    "zh": "适合家庭和团体",
+    "ko": "가족・그룹에게"
+   }
+  }
+ ],
+ "roomnote": {
+  "ja": "全4室・冷暖房とテレビ付き",
+  "en": "4 rooms with A/C and TV",
+  "zh": "共4间，带冷暖气和电视",
+  "ko": "전 4실・냉난방・TV"
+ },
+ "price": {
+  "ja": "1泊2食 2名で 24,000円〜（税込）",
+  "en": "From ¥24,000 for 2 guests, meals incl.",
+  "zh": "2人1晚含2餐 24,000日元起（含税）",
+  "ko": "2인 1박 2식 24,000엔~"
+ },
+ "plans": [
+  {
+   "ja": "自家農園ディナープラン",
+   "en": "Garden dinner plan",
+   "zh": "自家菜园晚餐套餐",
+   "ko": "자가 농원 디너 플랜"
+  },
+  {
+   "ja": "記念日プラン",
+   "en": "Anniversary plan",
+   "zh": "纪念日套餐",
+   "ko": "기념일 플랜"
+  },
+  {
+   "ja": "連泊プラン",
+   "en": "Multi-night plan",
+   "zh": "连住套餐",
+   "ko": "연박 플랜"
+  }
+ ],
+ "extras": {
+  "ja": "全館禁煙・無料駐車場・冬はタイヤチェーンを",
+  "en": "Non-smoking · Free parking · Chains needed in winter",
+  "zh": "全馆禁烟・免费停车・冬季需防滑链",
+  "ko": "전관 금연・무료 주차・겨울 체인 필요"
+ },
+ "address": {
+  "ja": "山梨県北杜市高根町清里3545-3060",
+  "en": "3545-3060 Kiyosato, Takane-cho, Hokuto",
+  "zh": "山梨县北杜市高根町清里3545-3060",
+  "ko": "야마나시현 호쿠토시 다카네초 기요사토 3545-3060"
+ },
+ "access": {
+  "ja": "JR小海線 清里駅からタクシーで約5分／須玉ICから約20分",
+  "en": "5 min by taxi from JR Kiyosato Sta. / 20 min from Sudama IC",
+  "zh": "JR清里站打车约5分钟／须玉IC约20分钟",
+  "ko": "JR 기요사토역 택시 약 5분 / 스다마 IC 약 20분"
+ },
+ "tel": "0551-48-3122"
+}

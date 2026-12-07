@@ -1,0 +1,143 @@
+{
+ "slug": "euphony",
+ "theme": "night",
+ "accent": "#6b5fb5",
+ "name": {
+  "ja": "ペンション ユーフォニー",
+  "en": "Pension Euphony",
+  "zh": "Euphony 民宿",
+  "ko": "펜션 유포니"
+ },
+ "area": {
+  "ja": "八ヶ岳南麓・甲斐大泉",
+  "en": "Kai-Oizumi, Yatsugatake",
+  "zh": "八岳南麓・甲斐大泉",
+  "ko": "가이오이즈미"
+ },
+ "catch": {
+  "ja": "フレンチのコースとワインで、大人の夜を。",
+  "en": "French courses and wine for a grown-up evening.",
+  "zh": "法式套餐配葡萄酒，享受成人之夜。",
+  "ko": "프렌치 코스와 와인으로 어른의 밤을."
+ },
+ "sub": {
+  "ja": "3組限定。高原の静けさの中で。",
+  "en": "Only 3 groups, in highland quiet.",
+  "zh": "每日限3组，在高原的宁静中。",
+  "ko": "3팀 한정, 고원의 고요 속에서."
+ },
+ "rating": {
+  "score": "",
+  "count": "",
+  "src": ""
+ },
+ "points": [
+  {
+   "icon": "🍷",
+   "t": {
+    "ja": "フレンチとワイン",
+    "en": "French & wine",
+    "zh": "法餐与葡萄酒",
+    "ko": "프렌치와 와인"
+   },
+   "d": {
+    "ja": "ゆっくり味わうコース料理。",
+    "en": "A course meal to savor slowly.",
+    "zh": "慢慢品味的套餐。",
+    "ko": "천천히 음미하는 코스 요리."
+   }
+  },
+  {
+   "icon": "🌙",
+   "t": {
+    "ja": "3組限定",
+    "en": "Only 3 groups",
+    "zh": "限3组",
+    "ko": "3팀 한정"
+   },
+   "d": {
+    "ja": "静かに過ごしたい大人のための宿。",
+    "en": "For adults who want quiet.",
+    "zh": "为想安静度假的成人而设。",
+    "ko": "조용히 쉬고 싶은 어른을 위한 숙소."
+   }
+  },
+  {
+   "icon": "🚉",
+   "t": {
+    "ja": "駅から送迎",
+    "en": "Station pickup",
+    "zh": "车站接送",
+    "ko": "역 송영"
+   },
+   "d": {
+    "ja": "甲斐大泉駅から徒歩12分。送迎は予約時に。",
+    "en": "12 min walk; pickup on request.",
+    "zh": "步行12分钟，可预约接送。",
+    "ko": "도보 12분, 예약 시 송영."
+   }
+  }
+ ],
+ "rooms": [
+  {
+   "t": {
+    "ja": "客室",
+    "en": "Guest rooms",
+    "zh": "客房",
+    "ko": "객실"
+   },
+   "n": "3",
+   "d": {
+    "ja": "1日3組さままで",
+    "en": "Up to 3 groups a day",
+    "zh": "每天最多3组",
+    "ko": "하루 3팀까지"
+   }
+  }
+ ],
+ "roomnote": {
+  "ja": "やまなしグリーンゾーン認証施設",
+  "en": "Yamanashi Green Zone certified",
+  "zh": "山梨绿区认证设施",
+  "ko": "야마나시 그린존 인증"
+ },
+ "price": {
+  "ja": "1泊2食 2名で 24,600円〜（税込）",
+  "en": "From ¥24,600 for 2 guests, meals incl.",
+  "zh": "2人1晚含2餐 24,600日元起",
+  "ko": "2인 1박 2식 24,600엔~"
+ },
+ "plans": [
+  {
+   "ja": "フレンチコースプラン",
+   "en": "French course plan",
+   "zh": "法式套餐",
+   "ko": "프렌치 코스 플랜"
+  },
+  {
+   "ja": "ワインペアリング",
+   "en": "Wine pairing",
+   "zh": "葡萄酒搭配",
+   "ko": "와인 페어링"
+  }
+ ],
+ "extras": {
+  "ja": "駐車場あり",
+  "en": "Parking",
+  "zh": "有停车场",
+  "ko": "주차장"
+ },
+ "address": {
+  "ja": "山梨県北杜市大泉町西井出8240-6805",
+  "en": "8240-6805 Nishiide, Oizumi-cho, Hokuto",
+  "zh": "山梨县北杜市大泉町西井出8240-6805",
+  "ko": "야마나시현 호쿠토시 오이즈미초 니시이데 8240-6805"
+ },
+ "access": {
+  "ja": "JR小海線 甲斐大泉駅から徒歩12分",
+  "en": "12 min walk from JR Kai-Oizumi Sta.",
+  "zh": "JR甲斐大泉站步行12分钟",
+  "ko": "JR 가이오이즈미역 도보 12분"
+ },
+ "tel": ""
+}

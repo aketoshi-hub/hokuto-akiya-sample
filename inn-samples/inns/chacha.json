@@ -1,0 +1,24 @@
+{
+ "slug":"chacha","theme":"meadow","accent":"#c0663a",
+ "name":{"ja":"わんわんペンション ちゃちゃ","en":"Dog-friendly Pension Chacha","zh":"可带狗民宿 Chacha","ko":"반려견 펜션 차차"},
+ "area":{"ja":"清里高原","en":"Kiyosato Highlands","zh":"清里高原","ko":"기요사토 고원"},
+ "catch":{"ja":"愛犬と同じ部屋で眠る、清里高原の休日。","en":"A Kiyosato holiday, sleeping in the same room as your dog.","zh":"和爱犬同住一室的清里高原假日。","ko":"반려견과 같은 방에서 자는 기요사토 고원의 휴일."},
+ "sub":{"ja":"ドッグランやお散歩道で遊んだら、宿でゆっくりコーヒーを。","en":"Play at dog runs and trails, then unwind with coffee at the inn.","zh":"在狗狗乐园和散步道玩够后，回民宿悠闲喝杯咖啡。","ko":"도그런과 산책길에서 놀고, 숙소에서 느긋하게 커피 한 잔."},
+ "rating":{"score":"4.6","count":"106","src":"じゃらんnet"},
+ "points":[
+  {"icon":"🐕","t":{"ja":"お部屋もラウンジも一緒","en":"Dogs welcome in rooms & lounge","zh":"客房和休息室都可同行","ko":"객실도 라운지도 함께"},"d":{"ja":"ケージの持ち込みもOK。館内は禁煙です。","en":"Crates welcome. Non-smoking inside.","zh":"可携带笼子。馆内禁烟。","ko":"케이지 반입 OK. 관내 금연."}},
+  {"icon":"🥩","t":{"ja":"地元の牛肉のディナー","en":"Local beef dinner","zh":"本地牛肉晚餐","ko":"지역 소고기 디너"},"d":{"ja":"山梨の牛肉が主役の和洋折衷コース。","en":"A Japanese-Western course starring Yamanashi beef.","zh":"以山梨牛肉为主角的和洋融合套餐。","ko":"야마나시 소고기가 주인공인 화양절충 코스."}},
+  {"icon":"🥬","t":{"ja":"高原野菜の朝ごはん","en":"Highland breakfast","zh":"高原蔬菜早餐","ko":"고원 채소 아침밥"},"d":{"ja":"清里の高原野菜と焼きたてパン。","en":"Kiyosato vegetables and fresh bread.","zh":"清里高原蔬菜配现烤面包。","ko":"기요사토 고원 채소와 갓 구운 빵."}}
+ ],
+ "rooms":[
+  {"t":{"ja":"ツイン","en":"Twin","zh":"双床房","ko":"트윈"},"n":"3","d":{"ja":"愛犬と2名さまで","en":"For two plus your dog","zh":"2人加爱犬","ko":"2인과 반려견"}},
+  {"t":{"ja":"ファミリールーム","en":"Family room","zh":"家庭房","ko":"패밀리룸"},"n":"3","d":{"ja":"多頭飼いのご家族にも","en":"Room for families with several dogs","zh":"适合多只狗狗的家庭","ko":"다두 가정에도"}}
+ ],
+ "roomnote":{"ja":"全6室・全室洋室","en":"6 Western-style rooms","zh":"共6间西式客房","ko":"전 6실・전 객실 양실"},
+ "price":{"ja":"1泊2食 2名で 13,000円〜（税込）・わんちゃん料金別","en":"From ¥13,000 for 2 guests, meals incl. (dog fee extra)","zh":"2人1晚含2餐 13,000日元起（含税，狗狗另计）","ko":"2인 1박 2식 13,000엔~ (반려견 요금 별도)"},
+ "plans":[{"ja":"わんちゃん連れスタンダード","en":"Standard with dog","zh":"带狗标准套餐","ko":"반려견 스탠다드"},{"ja":"連泊プラン","en":"Multi-night plan","zh":"连住套餐","ko":"연박 플랜"},{"ja":"素泊まり","en":"Room only","zh":"仅住宿","ko":"숙박만"}],
+ "extras":{"ja":"館内禁煙・駐車場あり","en":"Non-smoking · Parking","zh":"馆内禁烟・有停车场","ko":"관내 금연・주차장"},
+ "address":{"ja":"山梨県北杜市高根町（清里）","en":"Takane-cho (Kiyosato), Hokuto, Yamanashi","zh":"山梨县北杜市高根町（清里）","ko":"야마나시현 호쿠토시 다카네초(기요사토)"},
+ "access":{"ja":"JR小海線 清里駅から車で数分","en":"A few minutes by car from JR Kiyosato Station","zh":"从JR清里站开车几分钟","ko":"JR 기요사토역에서 차로 몇 분"},
+ "tel":"0551-20-7727"
+}

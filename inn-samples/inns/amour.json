@@ -1,0 +1,149 @@
+{
+ "slug": "amour",
+ "theme": "meadow",
+ "accent": "#d0607a",
+ "name": {
+  "ja": "ペンション アムール",
+  "en": "Pension Amour",
+  "zh": "Amour 民宿",
+  "ko": "펜션 아무르"
+ },
+ "area": {
+  "ja": "八ヶ岳南麓・甲斐大泉",
+  "en": "Kai-Oizumi, Yatsugatake",
+  "zh": "八岳南麓・甲斐大泉",
+  "ko": "가이오이즈미"
+ },
+ "catch": {
+  "ja": "朝は焼きたてのパン。標高1,150mの涼しい宿。",
+  "en": "Fresh-baked bread every morning, 1,150 m up.",
+  "zh": "每天早上现烤面包，海拔1150米的凉爽民宿。",
+  "ko": "아침엔 갓 구운 빵, 해발 1,150m의 시원한 숙소."
+ },
+ "sub": {
+  "ja": "甲斐大泉駅から歩いて8分。",
+  "en": "8 min walk from Kai-Oizumi Station.",
+  "zh": "距甲斐大泉站步行8分钟。",
+  "ko": "가이오이즈미역에서 도보 8분."
+ },
+ "rating": {
+  "score": "",
+  "count": "",
+  "src": ""
+ },
+ "points": [
+  {
+   "icon": "🥐",
+   "t": {
+    "ja": "焼きたてパンの朝食",
+    "en": "Fresh bread breakfast",
+    "zh": "现烤面包早餐",
+    "ko": "갓 구운 빵 아침"
+   },
+   "d": {
+    "ja": "パン作り体験も（1人900円）。",
+    "en": "Bread-making class too (¥900).",
+    "zh": "还可体验做面包（每人900日元）。",
+    "ko": "빵 만들기 체험도(1인 900엔)."
+   }
+  },
+  {
+   "icon": "🎂",
+   "t": {
+    "ja": "記念日ケーキ",
+    "en": "Celebration cakes",
+    "zh": "纪念日蛋糕",
+    "ko": "기념일 케이크"
+   },
+   "d": {
+    "ja": "誕生日や記念日に、手作りのケーキを。",
+    "en": "Homemade cakes for birthdays and anniversaries.",
+    "zh": "生日和纪念日可订手工蛋糕。",
+    "ko": "생일・기념일에 수제 케이크."
+   }
+  },
+  {
+   "icon": "🛁",
+   "t": {
+    "ja": "カギ付き家族風呂",
+    "en": "Lockable family bath",
+    "zh": "可上锁的家庭浴池",
+    "ko": "잠금식 가족탕"
+   },
+   "d": {
+    "ja": "全室エアコン、屋根付きデッキのベランダ。",
+    "en": "A/C in every room, covered deck balconies.",
+    "zh": "全部客房有空调，带顶棚阳台。",
+    "ko": "전 객실 에어컨, 지붕 있는 데크 발코니."
+   }
+  }
+ ],
+ "rooms": [
+  {
+   "t": {
+    "ja": "洋室",
+    "en": "Western rooms",
+    "zh": "西式客房",
+    "ko": "양실"
+   },
+   "n": "",
+   "d": {
+    "ja": "トイレ・洗面は改修済み",
+    "en": "Renovated toilets and washrooms",
+    "zh": "卫生间已翻新",
+    "ko": "화장실・세면대 리모델링"
+   }
+  }
+ ],
+ "roomnote": {
+  "ja": "冷蔵庫・電子レンジが使えます",
+  "en": "Fridge and microwave available",
+  "zh": "可使用冰箱和微波炉",
+  "ko": "냉장고・전자레인지 이용 가능"
+ },
+ "price": {
+  "ja": "令和8年の料金表は予約ページで",
+  "en": "See 2026 rates on booking page",
+  "zh": "2026年价格表见预订页",
+  "ko": "2026년 요금표는 예약 페이지에서"
+ },
+ "plans": [
+  {
+   "ja": "早割（1か月前まで5%引き）",
+   "en": "Early bird 5% off",
+   "zh": "提前1个月预订95折",
+   "ko": "조기 예약 5% 할인"
+  },
+  {
+   "ja": "パン作り体験つき",
+   "en": "With bread-making",
+   "zh": "含做面包体验",
+   "ko": "빵 만들기 체험 포함"
+  },
+  {
+   "ja": "年末年始プラン",
+   "en": "New Year plan",
+   "zh": "年末年初套餐",
+   "ko": "연말연시 플랜"
+  }
+ ],
+ "extras": {
+  "ja": "全館禁煙・PayPay・d払い可",
+  "en": "Non-smoking · PayPay accepted",
+  "zh": "全馆禁烟・可用PayPay",
+  "ko": "전관 금연・PayPay 가능"
+ },
+ "address": {
+  "ja": "山梨県北杜市大泉町西井出8240-1548",
+  "en": "8240-1548 Nishiide, Oizumi-cho, Hokuto",
+  "zh": "山梨县北杜市大泉町西井出8240-1548",
+  "ko": "야마나시현 호쿠토시 오이즈미초 니시이데 8240-1548"
+ },
+ "access": {
+  "ja": "JR小海線 甲斐大泉駅から徒歩8分",
+  "en": "8 min walk from JR Kai-Oizumi Sta.",
+  "zh": "JR甲斐大泉站步行8分钟",
+  "ko": "JR 가이오이즈미역 도보 8분"
+ },
+ "tel": "0551-38-3475"
+}

@@ -1,0 +1,143 @@
+{
+ "slug": "owl",
+ "theme": "forest",
+ "accent": "#7a5c2e",
+ "name": {
+  "ja": "懐石の宿 アウル",
+  "en": "Kaiseki Inn Owl",
+  "zh": "怀石料理旅馆 Owl",
+  "ko": "가이세키 숙소 아울"
+ },
+ "area": {
+  "ja": "小淵沢・八ヶ岳の森",
+  "en": "Kobuchizawa forest",
+  "zh": "小渊泽・八岳森林",
+  "ko": "고부치자와 숲"
+ },
+ "catch": {
+  "ja": "元板前の主人が仕立てる、八ヶ岳の四季の懐石。",
+  "en": "Seasonal kaiseki by our former head chef.",
+  "zh": "前料理长主人亲手烹制的八岳四季怀石。",
+  "ko": "전직 요리장 주인이 차리는 사계절 가이세키."
+ },
+ "sub": {
+  "ja": "じゃらんアワード2025 泊まって良かった宿大賞（山梨県・1〜50室）第2位。",
+  "en": "Jalan Award 2025: 2nd best inn in Yamanashi (1–50 rooms).",
+  "zh": "Jalan Award 2025 山梨县最佳住宿第2名（1〜50间）。",
+  "ko": "자란 어워드 2025 야마나시현 좋은 숙소 2위(1~50실)."
+ },
+ "rating": {
+  "score": "受賞",
+  "count": "2025",
+  "src": "じゃらんアワード"
+ },
+ "points": [
+  {
+   "icon": "🍱",
+   "t": {
+    "ja": "本格懐石",
+    "en": "Authentic kaiseki",
+    "zh": "正宗怀石料理",
+    "ko": "정통 가이세키"
+   },
+   "d": {
+    "ja": "1991年から夫婦で営む、懐石料理のペンション。",
+    "en": "A couple-run kaiseki pension since 1991.",
+    "zh": "1991年起夫妇经营的怀石料理民宿。",
+    "ko": "1991년부터 부부가 운영하는 가이세키 펜션."
+   }
+  },
+  {
+   "icon": "♨",
+   "t": {
+    "ja": "天然温泉のスパ",
+    "en": "Natural hot spring spa",
+    "zh": "天然温泉水疗",
+    "ko": "천연 온천 스파"
+   },
+   "d": {
+    "ja": "森の静けさの中で、ゆっくり温まる。",
+    "en": "Warm up slowly in the quiet of the forest.",
+    "zh": "在森林的静谧中慢慢温暖身心。",
+    "ko": "숲의 고요함 속에서 천천히 몸을 녹이세요."
+   }
+  },
+  {
+   "icon": "🦉",
+   "t": {
+    "ja": "3組限定",
+    "en": "Only 3 groups a day",
+    "zh": "每日限3组",
+    "ko": "하루 3팀 한정"
+   },
+   "d": {
+    "ja": "別荘地の森の中。大人の休日に。",
+    "en": "Hidden in a villa forest, made for grown-ups.",
+    "zh": "坐落于别墅区森林中，适合成人度假。",
+    "ko": "별장지 숲속, 어른들의 휴일에."
+   }
+  }
+ ],
+ "rooms": [
+  {
+   "t": {
+    "ja": "客室",
+    "en": "Guest rooms",
+    "zh": "客房",
+    "ko": "객실"
+   },
+   "n": "3",
+   "d": {
+    "ja": "1日3組様まで、または人数を限ってお迎えします",
+    "en": "We host up to 3 groups a day",
+    "zh": "每天最多接待3组客人",
+    "ko": "하루 최대 3팀"
+   }
+  }
+ ],
+ "roomnote": {
+  "ja": "ゆったり過ごせるよう人数を限っています",
+  "en": "Limited guests for a relaxed stay",
+  "zh": "限制人数，确保宁静",
+  "ko": "여유를 위해 인원 제한"
+ },
+ "price": {
+  "ja": "料金はプランページで（見本では省略）",
+  "en": "See plan page for rates",
+  "zh": "价格请见套餐页面",
+  "ko": "요금은 플랜 페이지에서"
+ },
+ "plans": [
+  {
+   "ja": "季節の懐石プラン",
+   "en": "Seasonal kaiseki plan",
+   "zh": "季节怀石套餐",
+   "ko": "계절 가이세키 플랜"
+  },
+  {
+   "ja": "記念日プラン",
+   "en": "Anniversary plan",
+   "zh": "纪念日套餐",
+   "ko": "기념일 플랜"
+  }
+ ],
+ "extras": {
+  "ja": "中高年のお客さまに人気",
+  "en": "Popular with mature travelers",
+  "zh": "深受中老年客人喜爱",
+  "ko": "중장년층에게 인기"
+ },
+ "address": {
+  "ja": "山梨県北杜市小淵沢町上笹尾3332-1610",
+  "en": "3332-1610 Kamisasao, Kobuchizawa, Hokuto",
+  "zh": "山梨县北杜市小渊泽町上笹尾3332-1610",
+  "ko": "야마나시현 호쿠토시 고부치자와초 가미사사오 3332-1610"
+ },
+ "access": {
+  "ja": "JR中央本線 小淵沢駅から車で約10分",
+  "en": "About 10 min by car from JR Kobuchizawa Sta.",
+  "zh": "JR小渊泽站开车约10分钟",
+  "ko": "JR 고부치자와역에서 차로 약 10분"
+ },
+ "tel": "0551-36-4541"
+}

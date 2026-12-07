@@ -1,0 +1,173 @@
+{
+ "slug": "toimoi",
+ "theme": "forest",
+ "accent": "#b5793a",
+ "name": {
+  "ja": "ペンション トワモワ",
+  "en": "Pension Toi Moi",
+  "zh": "Toi Moi 民宿",
+  "ko": "펜션 투아무아"
+ },
+ "area": {
+  "ja": "川俣渓谷・甲斐大泉",
+  "en": "Kawamata Gorge, Kai-Oizumi",
+  "zh": "川俣溪谷・甲斐大泉",
+  "ko": "가와마타 계곡"
+ },
+ "catch": {
+  "ja": "白樺林の中で、こだわりのフルコースと手作りケーキを。",
+  "en": "Full-course dinners and homemade cakes in a birch forest.",
+  "zh": "在白桦林中享用讲究的全套晚餐与手工蛋糕。",
+  "ko": "자작나무 숲에서 정성 코스 요리와 수제 케이크를."
+ },
+ "sub": {
+  "ja": "川俣渓谷沿いの静かな宿。温泉まで車で4分。",
+  "en": "A quiet inn by the gorge, 4 min to a hot spring.",
+  "zh": "川俣溪谷旁的安静民宿，开车4分钟到温泉。",
+  "ko": "계곡가의 조용한 숙소, 온천까지 차로 4분."
+ },
+ "rating": {
+  "score": "",
+  "count": "23",
+  "src": "じゃらんnet"
+ },
+ "points": [
+  {
+   "icon": "🍽",
+   "t": {
+    "ja": "フルコースディナー",
+    "en": "Full-course dinner",
+    "zh": "全套晚餐",
+    "ko": "풀코스 디너"
+   },
+   "d": {
+    "ja": "一皿ずつ、こだわって。",
+    "en": "Every plate made with care.",
+    "zh": "每道菜都用心制作。",
+    "ko": "한 접시 한 접시 정성껏."
+   }
+  },
+  {
+   "icon": "🍰",
+   "t": {
+    "ja": "甘さ控えめの手作りケーキ",
+    "en": "Lightly sweet homemade cake",
+    "zh": "低糖手工蛋糕",
+    "ko": "달지 않은 수제 케이크"
+   },
+   "d": {
+    "ja": "食後のお楽しみ。",
+    "en": "A treat after dinner.",
+    "zh": "饭后甜点。",
+    "ko": "식후의 즐거움."
+   }
+  },
+  {
+   "icon": "🛁",
+   "t": {
+    "ja": "貸切風呂が2つ",
+    "en": "Two private baths",
+    "zh": "两个包场浴池",
+    "ko": "전세탕 2곳"
+   },
+   "d": {
+    "ja": "甲斐大泉駅まで無料送迎あり（条件あり）。",
+    "en": "Free station pickup (conditions apply).",
+    "zh": "可免费接送至甲斐大泉站（有条件）。",
+    "ko": "역 무료 송영(조건 있음)."
+   }
+  }
+ ],
+ "rooms": [
+  {
+   "t": {
+    "ja": "ツイン",
+    "en": "Twin",
+    "zh": "双床房",
+    "ko": "트윈"
+   },
+   "n": "5",
+   "d": {
+    "ja": "おふたりで",
+    "en": "For two",
+    "zh": "2人入住",
+    "ko": "2인"
+   }
+  },
+  {
+   "t": {
+    "ja": "トリプル",
+    "en": "Triple",
+    "zh": "三人房",
+    "ko": "트리플"
+   },
+   "n": "2",
+   "d": {
+    "ja": "3名さまで",
+    "en": "For 3",
+    "zh": "3人入住",
+    "ko": "3인"
+   }
+  },
+  {
+   "t": {
+    "ja": "フォース",
+    "en": "Quad",
+    "zh": "四人房",
+    "ko": "포스"
+   },
+   "n": "1",
+   "d": {
+    "ja": "ご家族に",
+    "en": "For families",
+    "zh": "适合家庭",
+    "ko": "가족"
+   }
+  }
+ ],
+ "roomnote": {
+  "ja": "全8室・洋室",
+  "en": "8 Western-style rooms",
+  "zh": "共8间西式客房",
+  "ko": "전 8실 양실"
+ },
+ "price": {
+  "ja": "1泊2食 2名で 11,800円〜（税込）",
+  "en": "From ¥11,800 for 2 guests, meals incl.",
+  "zh": "2人1晚含2餐 11,800日元起",
+  "ko": "2인 1박 2식 11,800엔~"
+ },
+ "plans": [
+  {
+   "ja": "フルコースディナー",
+   "en": "Full-course dinner",
+   "zh": "全套晚餐",
+   "ko": "풀코스 디너"
+  },
+  {
+   "ja": "記念日ケーキつき",
+   "en": "With celebration cake",
+   "zh": "含纪念日蛋糕",
+   "ko": "기념일 케이크 포함"
+  }
+ ],
+ "extras": {
+  "ja": "駐車場10台・駅まで送迎",
+  "en": "Parking for 10 · Station pickup",
+  "zh": "停车位10个・车站接送",
+  "ko": "주차 10대・역 송영"
+ },
+ "address": {
+  "ja": "山梨県北杜市大泉町西井出8240-5356",
+  "en": "8240-5356 Nishiide, Oizumi-cho, Hokuto",
+  "zh": "山梨县北杜市大泉町西井出8240-5356",
+  "ko": "야마나시현 호쿠토시 오이즈미초 니시이데 8240-5356"
+ },
+ "access": {
+  "ja": "JR小海線 甲斐大泉駅から徒歩15分／長坂ICから15分",
+  "en": "15 min walk from JR Kai-Oizumi / 15 min from Nagasaka IC",
+  "zh": "JR甲斐大泉站步行15分钟",
+  "ko": "JR 가이오이즈미역 도보 15분"
+ },
+ "tel": "0551-38-2787"
+}

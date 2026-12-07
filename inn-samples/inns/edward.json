@@ -1,0 +1,158 @@
+{
+ "slug": "edward",
+ "theme": "meadow",
+ "accent": "#c26b2c",
+ "name": {
+  "ja": "ペンション プリンスエドワード",
+  "en": "Pension Prince Edward",
+  "zh": "Prince Edward 民宿",
+  "ko": "펜션 프린스에드워드"
+ },
+ "area": {
+  "ja": "八ヶ岳・甲斐大泉",
+  "en": "Kai-Oizumi, Yatsugatake",
+  "zh": "八岳・甲斐大泉",
+  "ko": "가이오이즈미"
+ },
+ "catch": {
+  "ja": "赤毛のアンの島みたいな、カントリー調の宿。",
+  "en": "A country-style inn, like Anne's island.",
+  "zh": "像《绿山墙的安妮》小岛一样的乡村风民宿。",
+  "ko": "빨간 머리 앤의 섬 같은 컨트리풍 숙소."
+ },
+ "sub": {
+  "ja": "地元の野菜と季節の果物で、家に帰ったようなくつろぎを。",
+  "en": "Local vegetables and seasonal fruit — feel at home.",
+  "zh": "本地蔬菜与时令水果，宾至如归。",
+  "ko": "지역 채소와 제철 과일로 집처럼 편안하게."
+ },
+ "rating": {
+  "score": "",
+  "count": "71",
+  "src": "じゃらんnet"
+ },
+ "points": [
+  {
+   "icon": "🏡",
+   "t": {
+    "ja": "カントリー調の館内",
+    "en": "Country-style interior",
+    "zh": "乡村风格室内",
+    "ko": "컨트리풍 실내"
+   },
+   "d": {
+    "ja": "家族やグループにうれしい部屋も。",
+    "en": "Family and group rooms available.",
+    "zh": "有适合家庭和团体的客房。",
+    "ko": "가족・그룹 객실도."
+   }
+  },
+  {
+   "icon": "🥕",
+   "t": {
+    "ja": "地元の野菜と果物",
+    "en": "Local veg & fruit",
+    "zh": "本地蔬菜与水果",
+    "ko": "지역 채소와 과일"
+   },
+   "d": {
+    "ja": "八ヶ岳の季節をそのまま食卓に。",
+    "en": "Yatsugatake's seasons on your plate.",
+    "zh": "把八岳四季搬上餐桌。",
+    "ko": "야쓰가타케의 계절을 식탁에."
+   }
+  },
+  {
+   "icon": "🛁",
+   "t": {
+    "ja": "家族風呂",
+    "en": "Family bath",
+    "zh": "家庭浴池",
+    "ko": "가족탕"
+   },
+   "d": {
+    "ja": "16時から21時まで貸切で。",
+    "en": "Private use from 4 to 9 pm.",
+    "zh": "16点至21点可包场。",
+    "ko": "16~21시 전세 이용."
+   }
+  }
+ ],
+ "rooms": [
+  {
+   "t": {
+    "ja": "ツイン",
+    "en": "Twin",
+    "zh": "双床房",
+    "ko": "트윈"
+   },
+   "n": "3",
+   "d": {
+    "ja": "おふたりで",
+    "en": "For two",
+    "zh": "2人入住",
+    "ko": "2인"
+   }
+  },
+  {
+   "t": {
+    "ja": "ファミリー・グループ",
+    "en": "Family / group",
+    "zh": "家庭・团体房",
+    "ko": "패밀리・그룹"
+   },
+   "n": "4",
+   "d": {
+    "ja": "ご家族や仲間と",
+    "en": "For families and friends",
+    "zh": "适合家庭朋友",
+    "ko": "가족・친구와"
+   }
+  }
+ ],
+ "roomnote": {
+  "ja": "全7室・全室ベッド・冷暖房付き",
+  "en": "7 rooms, all with beds and A/C",
+  "zh": "共7间，均有床和空调",
+  "ko": "전 7실, 침대・냉난방"
+ },
+ "price": {
+  "ja": "料金はプランページで（見本では省略）",
+  "en": "See plan page for rates",
+  "zh": "价格请见套餐页面",
+  "ko": "요금은 플랜 페이지에서"
+ },
+ "plans": [
+  {
+   "ja": "スタンダード",
+   "en": "Standard",
+   "zh": "标准套餐",
+   "ko": "스탠다드"
+  },
+  {
+   "ja": "ファミリープラン",
+   "en": "Family plan",
+   "zh": "家庭套餐",
+   "ko": "패밀리 플랜"
+  }
+ ],
+ "extras": {
+  "ja": "無料駐車場",
+  "en": "Free parking",
+  "zh": "免费停车",
+  "ko": "무료 주차"
+ },
+ "address": {
+  "ja": "山梨県北杜市大泉町西井出8240-4988",
+  "en": "8240-4988 Nishiide, Oizumi-cho, Hokuto",
+  "zh": "山梨县北杜市大泉町西井出8240-4988",
+  "ko": "야마나시현 호쿠토시 오이즈미초 니시이데 8240-4988"
+ },
+ "access": {
+  "ja": "JR小海線 甲斐大泉駅から徒歩15分／清里駅から車で5分",
+  "en": "15 min walk from Kai-Oizumi / 5 min drive from Kiyosato",
+  "zh": "JR甲斐大泉站步行15分钟",
+  "ko": "JR 가이오이즈미역 도보 15분"
+ },
+ "tel": "0551-38-2301"
+}

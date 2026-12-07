@@ -1,0 +1,25 @@
+{
+ "slug":"rekio","theme":"night","accent":"#e07a3f",
+ "name":{"ja":"ゲストイン・レキオ","en":"Guest Inn Rekio","zh":"Guest Inn Rekio 民宿","ko":"게스트인 레키오"},
+ "area":{"ja":"八ヶ岳南麓・甲斐大泉","en":"Kai-Oizumi, south foot of Mt. Yatsugatake","zh":"八岳南麓・甲斐大泉","ko":"야쓰가타케 남쪽 기슭・가이오이즈미"},
+ "catch":{"ja":"にごり湯の天然温泉と、沖縄料理と、満天の星。","en":"Natural hot spring, Okinawan cuisine, and a sky full of stars.","zh":"天然温泉、冲绳料理，还有满天繁星。","ko":"천연 온천, 오키나와 요리, 그리고 쏟아지는 별."},
+ "sub":{"ja":"1日4室だけの、家族で営む小さな宿です。","en":"A small family-run inn with only four rooms.","zh":"每天仅接待4间客房的家庭式小旅馆。","ko":"하루 4실만 운영하는 가족 경영의 작은 숙소입니다."},
+ "rating":{"score":"5.0","count":"376","src":"じゃらんnet"},
+ "points":[
+  {"icon":"♨","t":{"ja":"天然温泉・貸切風呂","en":"Private hot spring bath","zh":"天然温泉・包场浴池","ko":"천연 온천・전세 욕탕"},"d":{"ja":"甲斐大泉温泉のにごり湯を、貸切の展望風呂で。","en":"Cloudy Kai-Oizumi spring water in a private view bath.","zh":"在包场观景浴池享受甲斐大泉的乳白温泉。","ko":"가이오이즈미 온천의 탁한 온천수를 전세 전망탕에서."}},
+  {"icon":"🍣","t":{"ja":"沖縄料理とお鮨","en":"Okinawan dishes & sushi","zh":"冲绳料理与寿司","ko":"오키나와 요리와 스시"},"d":{"ja":"夕食はヘルシーな沖縄料理と山の幸。お鮨のプランも。朝は石窯パン。","en":"Healthy Okinawan dinner with mountain produce, sushi plans, and stone-oven bread for breakfast.","zh":"晚餐是健康的冲绳料理与山珍，另有寿司套餐。早餐是石窯面包。","ko":"저녁은 건강한 오키나와 요리와 산나물, 스시 플랜도. 아침은 돌가마 빵."}},
+  {"icon":"✦","t":{"ja":"星空と天文台","en":"Stargazing & observatory","zh":"星空与天文台","ko":"별하늘과 천문대"},"d":{"ja":"庭の天文台と望遠鏡で、八ヶ岳の星を。流星ポイントへの案内も。","en":"Telescopes in our garden observatory, plus tips on meteor spots.","zh":"在庭院天文台用望远镜观赏八岳星空，并介绍流星观测点。","ko":"정원 천문대의 망원경으로 야쓰가타케의 별을. 유성 포인트도 안내."}}
+ ],
+ "rooms":[
+  {"t":{"ja":"和洋室","en":"Japanese-Western room","zh":"和洋式客房","ko":"화양실"},"n":"2","d":{"ja":"ベッドと畳。三世代のご家族にも","en":"Beds plus tatami, great for families","zh":"床铺加榻榻米，适合三代同游","ko":"침대와 다다미, 3대 가족여행에도"}},
+  {"t":{"ja":"洋室","en":"Western room","zh":"西式客房","ko":"양실"},"n":"1","d":{"ja":"ご夫婦・カップルに","en":"For couples","zh":"适合夫妇、情侣","ko":"부부・커플에게"}},
+  {"t":{"ja":"和室","en":"Japanese room","zh":"和式客房","ko":"화실"},"n":"1","d":{"ja":"畳でゆったり","en":"Relax on tatami","zh":"在榻榻米上放松","ko":"다다미에서 여유롭게"}}
+ ],
+ "roomnote":{"ja":"全室バス・トイレ・エアコン付き","en":"All rooms with private bath, toilet and A/C","zh":"所有客房均带卫浴和空调","ko":"전 객실 욕실・화장실・에어컨 완비"},
+ "price":{"ja":"1泊2食 2名で 22,000円〜（税込）","en":"From ¥22,000 for 2 guests, dinner & breakfast incl.","zh":"2人1晚含2餐 22,000日元起（含税）","ko":"2인 1박 2식 22,000엔~ (세금 포함)"},
+ "plans":[{"ja":"お鮨プラン","en":"Sushi plan","zh":"寿司套餐","ko":"스시 플랜"},{"ja":"夫婦・カップルプラン","en":"Couples plan","zh":"夫妇情侣套餐","ko":"커플 플랜"},{"ja":"お子さま半額プラン","en":"Kids half-price plan","zh":"儿童半价套餐","ko":"어린이 반값 플랜"},{"ja":"シニアプラン","en":"Senior plan","zh":"长者套餐","ko":"시니어 플랜"}],
+ "extras":{"ja":"カード払い可・EV充電可・駐車場10台","en":"Cards accepted · EV charging · Parking for 10","zh":"可刷卡・可充电动车・停车位10个","ko":"카드 결제・EV 충전・주차 10대"},
+ "address":{"ja":"山梨県北杜市大泉町西井出8240-6436","en":"8240-6436 Nishiide, Oizumi-cho, Hokuto, Yamanashi","zh":"山梨县北杜市大泉町西井出8240-6436","ko":"야마나시현 호쿠토시 오이즈미초 니시이데 8240-6436"},
+ "access":{"ja":"JR小海線 甲斐大泉駅から車で約5分（送迎はご相談ください）","en":"About 5 min by car from JR Kai-Oizumi Station","zh":"从JR甲斐大泉站开车约5分钟","ko":"JR 가이오이즈미역에서 차로 약 5분"},
+ "tel":"0551-38-8120"
+}
